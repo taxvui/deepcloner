@@ -1,0 +1,18 @@
+{
+  "schema": "deepcloner-interaction-tests/v1",
+  "totalRouteViewportChecks": 48,
+  "anyHorizontalOverflow": false,
+  "consoleErrorCount": 0,
+  "pageErrorCount": 0,
+  "interactionChecks": {
+    "global_nav_store_flyout": true,
+    "entertainment_carousel_switch": true,
+    "i18n_footer_locale_switch": true,
+    "global_nav_live_search": true,
+    "mac_lineup_tab_filter": true,
+    "shopping_bag_persisted_reload": true,
+    "mobile_hamburger_curtain": true,
+    "mobile_footer_accordion": true
+  },
+  "allPassed": true
+}

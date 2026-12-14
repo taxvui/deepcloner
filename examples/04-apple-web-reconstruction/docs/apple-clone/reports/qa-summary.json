@@ -1,0 +1,92 @@
+{
+  "totalRouteViewportChecks": 48,
+  "consoleErrors": [],
+  "pageErrors": [],
+  "anyHorizontalOverflow": false,
+  "strictFidelityViolations": [],
+  "interactionChecks": {
+    "global_nav_store_flyout": true,
+    "entertainment_carousel_switch": true,
+    "i18n_footer_locale_switch": true,
+    "global_nav_live_search": true,
+    "mac_lineup_tab_filter": true,
+    "shopping_bag_persisted_reload": true,
+    "mobile_hamburger_curtain": true,
+    "mobile_footer_accordion": true
+  },
+  "visualDiffMetrics": [
+    {
+      "screen": "Homepage Hero 1 (1440x900)",
+      "rgbSimilarityPct": 85.23
+    },
+    {
+      "screen": "Store Flyout Curtain (1440x900)",
+      "rgbSimilarityPct": 94.7
+    },
+    {
+      "screen": "Apple Store Online (1440x900)",
+      "rgbSimilarityPct": 88.53
+    },
+    {
+      "screen": "Mac Family (1440x900)",
+      "rgbSimilarityPct": 94.35
+    },
+    {
+      "screen": "iPhone Family (1440x900)",
+      "rgbSimilarityPct": 90.03
+    },
+    {
+      "screen": "Apple Support (1440x900)",
+      "rgbSimilarityPct": 96.24
+    },
+    {
+      "screen": "Homepage Mobile (390x844)",
+      "rgbSimilarityPct": 77.05
+    }
+  ],
+  "astCoverage": {
+    "status": "COMPLETE",
+    "analyzedFileCount": 14,
+    "astBackedFileCount": 14,
+    "partialParseErrorFiles": 0,
+    "sourceMapCount": 0,
+    "omittedFiles": []
+  },
+  "astEvidenceId": "ev-fd22487263da",
+  "equivalenceVerification": {
+    "evidenceId": "ev-259d2dc5244a",
+    "schema": "deepcloner-equivalence-verification/v1",
+    "generatedAt": "2026-12-14T05:34:20.922359+00:00",
+    "status": "PASS",
+    "strict": true,
+    "routeParity": {
+      "expectedCount": 12,
+      "reconstructedCount": 12,
+      "missingRoutes": []
+    },
+    "interactionParity": {
+      "expectedCount": 8,
+      "reconstructedCount": 8,
+      "missingInteractions": []
+    },
+    "accessibilityAudit": {
+      "original": {
+        "lang": "en-US",
+        "dir": "ltr",
+        "missingAltCount": 0,
+        "unlabeledButtonCount": 0
+      },
+      "reconstructed": {
+        "lang": "en-US",
+        "dir": "ltr",
+        "missingAltCount": 0,
+        "unlabeledButtonCount": 0
+      }
+    },
+    "securityAudit": {
+      "unredactedSecretDetected": false,
+      "promptInjectionFlags": []
+    },
+    "failures": []
+  }
+}

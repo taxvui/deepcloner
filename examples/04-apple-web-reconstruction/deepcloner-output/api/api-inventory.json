@@ -1,0 +1,17 @@
+{
+  "schema": "deepcloner-api-inventory/v1",
+  "authScope": "public",
+  "externalRuntimeCalls": [],
+  "localPersistence": [
+    {
+      "storageKey": "apple_clone_bag_v1",
+      "mechanism": "window.localStorage",
+      "purpose": "Persists Shopping Bag line items and quantities across page reloads without contacting Apple private APIs."
+    },
+    {
+      "storageKey": "apple_clone_locale",
+      "mechanism": "window.localStorage",
+      "purpose": "Persists selected locale (en-US or es-US) triggered from the Apple Footer locale link."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "deepcloner-asset-inventory/v1",
+  "policy": "Zero unauthorized hotlinking of copyrighted Apple photography; all hardware, gift-bow, Apple mark, and entertainment posters are rendered via original clean-room SVG components in src/components/ProductArtwork.tsx.",
+  "svgComponents": [
+    "AppleLogoSvg",
+    "ChapterDeviceIcon",
+    "IphoneHeroArt",
+    "MotherDayBowArt",
+    "AirPodsProArt",
+    "IpadPromoArt",
+    "WatchSeries12Art",
+    "MacBookNeoArt",
+    "HomeViewArt",
+    "IphoneUpgradeArt",
+    "AppleCardArt",
+    "SupportHeroArt"
+  ],
+  "referenceScreenshotsDir": "docs/apple-clone/reference-screenshots",
+  "referenceScreenshotCount": 24
+}

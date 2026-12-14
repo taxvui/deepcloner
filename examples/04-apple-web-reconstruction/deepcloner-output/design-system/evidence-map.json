@@ -1,0 +1,891 @@
+{
+  "schema": "deepcloner-evidence-map/v2",
+  "generatedAt": "2026-12-14T05:21:07.896994+00:00",
+  "totalRecords": 11,
+  "statusCounts": {
+    "VERIFIED": 11,
+    "INFERRED": 0,
+    "UNKNOWN": 0,
+    "CONFLICTED": 0
+  },
+  "meanConfidence": 1.0,
+  "rubricWeights": {
+    "directObservation": 0.4,
+    "multiSignalCorroboration": 0.25,
+    "contextMatch": 0.2,
+    "provenanceValid": 0.15,
+    "partialCapturePenalty": -0.15,
+    "conflictPenalty": -0.35
+  },
+  "records": [
+    {
+      "evidenceId": "ev-a0b9774710bb",
+      "url": "https://www.apple.com/",
+      "route": "/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "deviceProfile": "desktop",
+      "selector": "document[theme=light][vp=1440x900]",
+      "componentRef": "design-tokens:light",
+      "observedData": {
+        "cssVarCount": 27,
+        "loadedFonts": [
+          "SF Pro Display",
+          "SF Pro Text",
+          "SF Pro Icons"
+        ],
+        "theme": "light"
+      },
+      "cssProperties": {
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 5884
+        },
+        "display": "block",
+        "position": "relative",
+        "zIndex": "auto",
+        "height": "5884px",
+        "minHeight": "0px",
+        "textAlign": "center",
+        "flexDirection": "row",
+        "justifyContent": "center",
+        "alignItems": "center",
+        "gridTemplateColumns": "none",
+        "gap": "12px",
+        "padding": "0px",
+        "margin": "0px",
+        "border": "0px none",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "#ffffff",
+        "backgroundImage": "",
+        "color": "#1d1d1f",
+        "fontFamily": "\"SF Pro Display\", \"SF Pro Text\", -apple-system, BlinkMacSystemFont, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "1.2",
+        "letterSpacing": "-0.022em",
+        "pseudoBefore": "",
+        "pseudoAfter": ""
+      },
+      "interactionState": "default",
+      "screenshotRef": "docs/apple-clone/reference-screenshots/home_hero1_1440x900.png",
+      "artifactRef": "",
+      "timestamp": "2026-12-14T05:21:07.893406+00:00",
+      "source": "dom_inspector",
+      "corroboratingSources": [
+        "playwright_runtime"
+      ],
+      "truncated": false,
+      "confidenceScore": 1.0,
+      "confidenceBreakdown": {
+        "directObservation": 0.4,
+        "multiSignalCorroboration": 0.25,
+        "contextMatch": 0.2,
+        "provenanceValid": 0.15,
+        "partialCapturePenalty": 0.0,
+        "conflictPenalty": 0.0,
+        "cappedByInference": false,
+        "rawScore": 1.0,
+        "finalScore": 1.0
+      },
+      "verificationStatus": "VERIFIED",
+      "inferenceExplanation": "",
+      "conflicts": []
+    },
+    {
+      "evidenceId": "ev-b24909112bd4",
+      "url": "https://www.apple.com/",
+      "route": "/",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "deviceProfile": "laptop",
+      "selector": "document[theme=light][vp=1280x800]",
+      "componentRef": "design-tokens:light",
+      "observedData": {
+        "cssVarCount": 27,
+        "loadedFonts": [
+          "SF Pro Display",
+          "SF Pro Text",
+          "SF Pro Icons"
+        ],
+        "theme": "light"
+      },
+      "cssProperties": {
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 5884
+        },
+        "display": "block",
+        "position": "relative",
+        "zIndex": "auto",
+        "height": "5884px",
+        "minHeight": "0px",
+        "textAlign": "center",
+        "flexDirection": "row",
+        "justifyContent": "center",
+        "alignItems": "center",
+        "gridTemplateColumns": "none",
+        "gap": "12px",
+        "padding": "0px",
+        "margin": "0px",
+        "border": "0px none",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "#ffffff",
+        "backgroundImage": "",
+        "color": "#1d1d1f",
+        "fontFamily": "\"SF Pro Display\", \"SF Pro Text\", -apple-system, BlinkMacSystemFont, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "1.2",
+        "letterSpacing": "-0.022em",
+        "pseudoBefore": "",
+        "pseudoAfter": ""
+      },
+      "interactionState": "default",
+      "screenshotRef": "docs/apple-clone/reference-screenshots/home_laptop_1280x800.png",
+      "artifactRef": "",
+      "timestamp": "2026-12-14T05:21:07.893716+00:00",
+      "source": "dom_inspector",
+      "corroboratingSources": [
+        "playwright_runtime"
+      ],
+      "truncated": false,
+      "confidenceScore": 1.0,
+      "confidenceBreakdown": {
+        "directObservation": 0.4,
+        "multiSignalCorroboration": 0.25,
+        "contextMatch": 0.2,
+        "provenanceValid": 0.15,
+        "partialCapturePenalty": 0.0,
+        "conflictPenalty": 0.0,
+        "cappedByInference": false,
+        "rawScore": 1.0,
+        "finalScore": 1.0
+      },
+      "verificationStatus": "VERIFIED",
+      "inferenceExplanation": "",
+      "conflicts": []
+    },
+    {
+      "evidenceId": "ev-e71a222100d0",
+      "url": "https://www.apple.com/",
+      "route": "/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "deviceProfile": "tablet",
+      "selector": "document[theme=light][vp=768x1024]",
+      "componentRef": "design-tokens:light",
+      "observedData": {
+        "cssVarCount": 27,
+        "loadedFonts": [
+          "SF Pro Display",
+          "SF Pro Text",
+          "SF Pro Icons"
+        ],
+        "theme": "light"
+      },
+      "cssProperties": {
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 5884
+        },
+        "display": "block",
+        "position": "relative",
+        "zIndex": "auto",
+        "height": "5884px",
+        "minHeight": "0px",
+        "textAlign": "center",
+        "flexDirection": "row",
+        "justifyContent": "center",
+        "alignItems": "center",
+        "gridTemplateColumns": "none",
+        "gap": "12px",
+        "padding": "0px",
+        "margin": "0px",
+        "border": "0px none",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "#ffffff",
+        "backgroundImage": "",
+        "color": "#1d1d1f",
+        "fontFamily": "\"SF Pro Display\", \"SF Pro Text\", -apple-system, BlinkMacSystemFont, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "1.2",
+        "letterSpacing": "-0.022em",
+        "pseudoBefore": "",
+        "pseudoAfter": ""
+      },
+      "interactionState": "default",
+      "screenshotRef": "docs/apple-clone/reference-screenshots/home_tablet_768x1024.png",
+      "artifactRef": "",
+      "timestamp": "2026-12-14T05:21:07.893942+00:00",
+      "source": "dom_inspector",
+      "corroboratingSources": [
+        "playwright_runtime"
+      ],
+      "truncated": false,
+      "confidenceScore": 1.0,
+      "confidenceBreakdown": {
+        "directObservation": 0.4,
+        "multiSignalCorroboration": 0.25,
+        "contextMatch": 0.2,
+        "provenanceValid": 0.15,
+        "partialCapturePenalty": 0.0,
+        "conflictPenalty": 0.0,
+        "cappedByInference": false,
+        "rawScore": 1.0,
+        "finalScore": 1.0
+      },
+      "verificationStatus": "VERIFIED",
+      "inferenceExplanation": "",
+      "conflicts": []
+    },
+    {
+      "evidenceId": "ev-7e50eba92971",
+      "url": "https://www.apple.com/",
+      "route": "/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "deviceProfile": "mobile",
+      "selector": "document[theme=light][vp=390x844]",
+      "componentRef": "design-tokens:light",
+      "observedData": {
+        "cssVarCount": 27,
+        "loadedFonts": [
+          "SF Pro Display",
+          "SF Pro Text",
+          "SF Pro Icons"
+        ],
+        "theme": "light"
+      },
+      "cssProperties": {
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 5884
+        },
+        "display": "block",
+        "position": "relative",
+        "zIndex": "auto",
+        "height": "5884px",
+        "minHeight": "0px",
+        "textAlign": "center",
+        "flexDirection": "row",
+        "justifyContent": "center",
+        "alignItems": "center",
+        "gridTemplateColumns": "none",
+        "gap": "12px",
+        "padding": "0px",
+        "margin": "0px",
+        "border": "0px none",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "#ffffff",
+        "backgroundImage": "",
+        "color": "#1d1d1f",
+        "fontFamily": "\"SF Pro Display\", \"SF Pro Text\", -apple-system, BlinkMacSystemFont, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "1.2",
+        "letterSpacing": "-0.022em",
+        "pseudoBefore": "",
+        "pseudoAfter": ""
+      },
+      "interactionState": "default",
+      "screenshotRef": "docs/apple-clone/reference-screenshots/home_mobile_390x844.png",
+      "artifactRef": "",
+      "timestamp": "2026-12-14T05:21:07.894149+00:00",
+      "source": "dom_inspector",
+      "corroboratingSources": [
+        "playwright_runtime"
+      ],
+      "truncated": false,
+      "confidenceScore": 1.0,
+      "confidenceBreakdown": {
+        "directObservation": 0.4,
+        "multiSignalCorroboration": 0.25,
+        "contextMatch": 0.2,
+        "provenanceValid": 0.15,
+        "partialCapturePenalty": 0.0,
+        "conflictPenalty": 0.0,
+        "cappedByInference": false,
+        "rawScore": 1.0,
+        "finalScore": 1.0
+      },
+      "verificationStatus": "VERIFIED",
+      "inferenceExplanation": "",
+      "conflicts": []
+    },
+    {
+      "evidenceId": "ev-fc14b2b34b88",
+      "url": "https://www.apple.com/store",
+      "route": "/store",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "deviceProfile": "desktop",
+      "selector": "document[theme=light][vp=1440x900]",
+      "componentRef": "design-tokens:light",
+      "observedData": {
+        "cssVarCount": 27,
+        "loadedFonts": [
+          "SF Pro Display",
+          "SF Pro Text",
+          "SF Pro Icons"
+        ],
+        "theme": "light"
+      },
+      "cssProperties": {
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 5884
+        },
+        "display": "block",
+        "position": "relative",
+        "zIndex": "auto",
+        "height": "5884px",
+        "minHeight": "0px",
+        "textAlign": "center",
+        "flexDirection": "row",
+        "justifyContent": "center",
+        "alignItems": "center",
+        "gridTemplateColumns": "none",
+        "gap": "12px",
+        "padding": "0px",
+        "margin": "0px",
+        "border": "0px none",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "#ffffff",
+        "backgroundImage": "",
+        "color": "#1d1d1f",
+        "fontFamily": "\"SF Pro Display\", \"SF Pro Text\", -apple-system, BlinkMacSystemFont, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "1.2",
+        "letterSpacing": "-0.022em",
+        "pseudoBefore": "",
+        "pseudoAfter": ""
+      },
+      "interactionState": "default",
+      "screenshotRef": "docs/apple-clone/reference-screenshots/route_store_1440x900.png",
+      "artifactRef": "",
+      "timestamp": "2026-12-14T05:21:07.894363+00:00",
+      "source": "dom_inspector",
+      "corroboratingSources": [
+        "playwright_runtime"
+      ],
+      "truncated": false,
+      "confidenceScore": 1.0,
+      "confidenceBreakdown": {
+        "directObservation": 0.4,
+        "multiSignalCorroboration": 0.25,
+        "contextMatch": 0.2,
+        "provenanceValid": 0.15,
+        "partialCapturePenalty": 0.0,
+        "conflictPenalty": 0.0,
+        "cappedByInference": false,
+        "rawScore": 1.0,
+        "finalScore": 1.0
+      },
+      "verificationStatus": "VERIFIED",
+      "inferenceExplanation": "",
+      "conflicts": []
+    },
+    {
+      "evidenceId": "ev-8c2bb4ce5517",
+      "url": "https://www.apple.com/mac",
+      "route": "/mac",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "deviceProfile": "desktop",
+      "selector": "document[theme=light][vp=1440x900]",
+      "componentRef": "design-tokens:light",
+      "observedData": {
+        "cssVarCount": 27,
+        "loadedFonts": [
+          "SF Pro Display",
+          "SF Pro Text",
+          "SF Pro Icons"
+        ],
+        "theme": "light"
+      },
+      "cssProperties": {
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 5884
+        },
+        "display": "block",
+        "position": "relative",
+        "zIndex": "auto",
+        "height": "5884px",
+        "minHeight": "0px",
+        "textAlign": "center",
+        "flexDirection": "row",
+        "justifyContent": "center",
+        "alignItems": "center",
+        "gridTemplateColumns": "none",
+        "gap": "12px",
+        "padding": "0px",
+        "margin": "0px",
+        "border": "0px none",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "#ffffff",
+        "backgroundImage": "",
+        "color": "#1d1d1f",
+        "fontFamily": "\"SF Pro Display\", \"SF Pro Text\", -apple-system, BlinkMacSystemFont, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "1.2",
+        "letterSpacing": "-0.022em",
+        "pseudoBefore": "",
+        "pseudoAfter": ""
+      },
+      "interactionState": "default",
+      "screenshotRef": "docs/apple-clone/reference-screenshots/route_mac_1440x900.png",
+      "artifactRef": "",
+      "timestamp": "2026-12-14T05:21:07.894573+00:00",
+      "source": "dom_inspector",
+      "corroboratingSources": [
+        "playwright_runtime"
+      ],
+      "truncated": false,
+      "confidenceScore": 1.0,
+      "confidenceBreakdown": {
+        "directObservation": 0.4,
+        "multiSignalCorroboration": 0.25,
+        "contextMatch": 0.2,
+        "provenanceValid": 0.15,
+        "partialCapturePenalty": 0.0,
+        "conflictPenalty": 0.0,
+        "cappedByInference": false,
+        "rawScore": 1.0,
+        "finalScore": 1.0
+      },
+      "verificationStatus": "VERIFIED",
+      "inferenceExplanation": "",
+      "conflicts": []
+    },
+    {
+      "evidenceId": "ev-3f0ac8ed05f6",
+      "url": "https://www.apple.com/ipad",
+      "route": "/ipad",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "deviceProfile": "desktop",
+      "selector": "document[theme=light][vp=1440x900]",
+      "componentRef": "design-tokens:light",
+      "observedData": {
+        "cssVarCount": 27,
+        "loadedFonts": [
+          "SF Pro Display",
+          "SF Pro Text",
+          "SF Pro Icons"
+        ],
+        "theme": "light"
+      },
+      "cssProperties": {
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 5884
+        },
+        "display": "block",
+        "position": "relative",
+        "zIndex": "auto",
+        "height": "5884px",
+        "minHeight": "0px",
+        "textAlign": "center",
+        "flexDirection": "row",
+        "justifyContent": "center",
+        "alignItems": "center",
+        "gridTemplateColumns": "none",
+        "gap": "12px",
+        "padding": "0px",
+        "margin": "0px",
+        "border": "0px none",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "#ffffff",
+        "backgroundImage": "",
+        "color": "#1d1d1f",
+        "fontFamily": "\"SF Pro Display\", \"SF Pro Text\", -apple-system, BlinkMacSystemFont, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "1.2",
+        "letterSpacing": "-0.022em",
+        "pseudoBefore": "",
+        "pseudoAfter": ""
+      },
+      "interactionState": "default",
+      "screenshotRef": "docs/apple-clone/reference-screenshots/route_ipad_1440x900.png",
+      "artifactRef": "",
+      "timestamp": "2026-12-14T05:21:07.894778+00:00",
+      "source": "dom_inspector",
+      "corroboratingSources": [
+        "playwright_runtime"
+      ],
+      "truncated": false,
+      "confidenceScore": 1.0,
+      "confidenceBreakdown": {
+        "directObservation": 0.4,
+        "multiSignalCorroboration": 0.25,
+        "contextMatch": 0.2,
+        "provenanceValid": 0.15,
+        "partialCapturePenalty": 0.0,
+        "conflictPenalty": 0.0,
+        "cappedByInference": false,
+        "rawScore": 1.0,
+        "finalScore": 1.0
+      },
+      "verificationStatus": "VERIFIED",
+      "inferenceExplanation": "",
+      "conflicts": []
+    },
+    {
+      "evidenceId": "ev-86df1a7c0fd4",
+      "url": "https://www.apple.com/iphone",
+      "route": "/iphone",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "deviceProfile": "desktop",
+      "selector": "document[theme=light][vp=1440x900]",
+      "componentRef": "design-tokens:light",
+      "observedData": {
+        "cssVarCount": 27,
+        "loadedFonts": [
+          "SF Pro Display",
+          "SF Pro Text",
+          "SF Pro Icons"
+        ],
+        "theme": "light"
+      },
+      "cssProperties": {
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 5884
+        },
+        "display": "block",
+        "position": "relative",
+        "zIndex": "auto",
+        "height": "5884px",
+        "minHeight": "0px",
+        "textAlign": "center",
+        "flexDirection": "row",
+        "justifyContent": "center",
+        "alignItems": "center",
+        "gridTemplateColumns": "none",
+        "gap": "12px",
+        "padding": "0px",
+        "margin": "0px",
+        "border": "0px none",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "#ffffff",
+        "backgroundImage": "",
+        "color": "#1d1d1f",
+        "fontFamily": "\"SF Pro Display\", \"SF Pro Text\", -apple-system, BlinkMacSystemFont, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "1.2",
+        "letterSpacing": "-0.022em",
+        "pseudoBefore": "",
+        "pseudoAfter": ""
+      },
+      "interactionState": "default",
+      "screenshotRef": "docs/apple-clone/reference-screenshots/route_iphone_1440x900.png",
+      "artifactRef": "",
+      "timestamp": "2026-12-14T05:21:07.894982+00:00",
+      "source": "dom_inspector",
+      "corroboratingSources": [
+        "playwright_runtime"
+      ],
+      "truncated": false,
+      "confidenceScore": 1.0,
+      "confidenceBreakdown": {
+        "directObservation": 0.4,
+        "multiSignalCorroboration": 0.25,
+        "contextMatch": 0.2,
+        "provenanceValid": 0.15,
+        "partialCapturePenalty": 0.0,
+        "conflictPenalty": 0.0,
+        "cappedByInference": false,
+        "rawScore": 1.0,
+        "finalScore": 1.0
+      },
+      "verificationStatus": "VERIFIED",
+      "inferenceExplanation": "",
+      "conflicts": []
+    },
+    {
+      "evidenceId": "ev-b2d616f04f5f",
+      "url": "https://www.apple.com/watch",
+      "route": "/watch",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "deviceProfile": "desktop",
+      "selector": "document[theme=light][vp=1440x900]",
+      "componentRef": "design-tokens:light",
+      "observedData": {
+        "cssVarCount": 27,
+        "loadedFonts": [
+          "SF Pro Display",
+          "SF Pro Text",
+          "SF Pro Icons"
+        ],
+        "theme": "light"
+      },
+      "cssProperties": {
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 5884
+        },
+        "display": "block",
+        "position": "relative",
+        "zIndex": "auto",
+        "height": "5884px",
+        "minHeight": "0px",
+        "textAlign": "center",
+        "flexDirection": "row",
+        "justifyContent": "center",
+        "alignItems": "center",
+        "gridTemplateColumns": "none",
+        "gap": "12px",
+        "padding": "0px",
+        "margin": "0px",
+        "border": "0px none",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "#ffffff",
+        "backgroundImage": "",
+        "color": "#1d1d1f",
+        "fontFamily": "\"SF Pro Display\", \"SF Pro Text\", -apple-system, BlinkMacSystemFont, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "1.2",
+        "letterSpacing": "-0.022em",
+        "pseudoBefore": "",
+        "pseudoAfter": ""
+      },
+      "interactionState": "default",
+      "screenshotRef": "docs/apple-clone/reference-screenshots/route_watch_1440x900.png",
+      "artifactRef": "",
+      "timestamp": "2026-12-14T05:21:07.895184+00:00",
+      "source": "dom_inspector",
+      "corroboratingSources": [
+        "playwright_runtime"
+      ],
+      "truncated": false,
+      "confidenceScore": 1.0,
+      "confidenceBreakdown": {
+        "directObservation": 0.4,
+        "multiSignalCorroboration": 0.25,
+        "contextMatch": 0.2,
+        "provenanceValid": 0.15,
+        "partialCapturePenalty": 0.0,
+        "conflictPenalty": 0.0,
+        "cappedByInference": false,
+        "rawScore": 1.0,
+        "finalScore": 1.0
+      },
+      "verificationStatus": "VERIFIED",
+      "inferenceExplanation": "",
+      "conflicts": []
+    },
+    {
+      "evidenceId": "ev-2393e319dfe9",
+      "url": "https://www.apple.com/airpods",
+      "route": "/airpods",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "deviceProfile": "desktop",
+      "selector": "document[theme=light][vp=1440x900]",
+      "componentRef": "design-tokens:light",
+      "observedData": {
+        "cssVarCount": 27,
+        "loadedFonts": [
+          "SF Pro Display",
+          "SF Pro Text",
+          "SF Pro Icons"
+        ],
+        "theme": "light"
+      },
+      "cssProperties": {
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 5884
+        },
+        "display": "block",
+        "position": "relative",
+        "zIndex": "auto",
+        "height": "5884px",
+        "minHeight": "0px",
+        "textAlign": "center",
+        "flexDirection": "row",
+        "justifyContent": "center",
+        "alignItems": "center",
+        "gridTemplateColumns": "none",
+        "gap": "12px",
+        "padding": "0px",
+        "margin": "0px",
+        "border": "0px none",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "#ffffff",
+        "backgroundImage": "",
+        "color": "#1d1d1f",
+        "fontFamily": "\"SF Pro Display\", \"SF Pro Text\", -apple-system, BlinkMacSystemFont, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "1.2",
+        "letterSpacing": "-0.022em",
+        "pseudoBefore": "",
+        "pseudoAfter": ""
+      },
+      "interactionState": "default",
+      "screenshotRef": "docs/apple-clone/reference-screenshots/route_airpods_1440x900.png",
+      "artifactRef": "",
+      "timestamp": "2026-12-14T05:21:07.895412+00:00",
+      "source": "dom_inspector",
+      "corroboratingSources": [
+        "playwright_runtime"
+      ],
+      "truncated": false,
+      "confidenceScore": 1.0,
+      "confidenceBreakdown": {
+        "directObservation": 0.4,
+        "multiSignalCorroboration": 0.25,
+        "contextMatch": 0.2,
+        "provenanceValid": 0.15,
+        "partialCapturePenalty": 0.0,
+        "conflictPenalty": 0.0,
+        "cappedByInference": false,
+        "rawScore": 1.0,
+        "finalScore": 1.0
+      },
+      "verificationStatus": "VERIFIED",
+      "inferenceExplanation": "",
+      "conflicts": []
+    },
+    {
+      "evidenceId": "ev-bc4ccb068872",
+      "url": "https://www.apple.com/support",
+      "route": "/support",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "deviceProfile": "desktop",
+      "selector": "document[theme=light][vp=1440x900]",
+      "componentRef": "design-tokens:light",
+      "observedData": {
+        "cssVarCount": 27,
+        "loadedFonts": [
+          "SF Pro Display",
+          "SF Pro Text",
+          "SF Pro Icons"
+        ],
+        "theme": "light"
+      },
+      "cssProperties": {
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 5884
+        },
+        "display": "block",
+        "position": "relative",
+        "zIndex": "auto",
+        "height": "5884px",
+        "minHeight": "0px",
+        "textAlign": "center",
+        "flexDirection": "row",
+        "justifyContent": "center",
+        "alignItems": "center",
+        "gridTemplateColumns": "none",
+        "gap": "12px",
+        "padding": "0px",
+        "margin": "0px",
+        "border": "0px none",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "#ffffff",
+        "backgroundImage": "",
+        "color": "#1d1d1f",
+        "fontFamily": "\"SF Pro Display\", \"SF Pro Text\", -apple-system, BlinkMacSystemFont, sans-serif",
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "lineHeight": "1.2",
+        "letterSpacing": "-0.022em",
+        "pseudoBefore": "",
+        "pseudoAfter": ""
+      },
+      "interactionState": "default",
+      "screenshotRef": "docs/apple-clone/reference-screenshots/route_support_1440x900.png",
+      "artifactRef": "",
+      "timestamp": "2026-12-14T05:21:07.895614+00:00",
+      "source": "dom_inspector",
+      "corroboratingSources": [
+        "playwright_runtime"
+      ],
+      "truncated": false,
+      "confidenceScore": 1.0,
+      "confidenceBreakdown": {
+        "directObservation": 0.4,
+        "multiSignalCorroboration": 0.25,
+        "contextMatch": 0.2,
+        "provenanceValid": 0.15,
+        "partialCapturePenalty": 0.0,
+        "conflictPenalty": 0.0,
+        "cappedByInference": false,
+        "rawScore": 1.0,
+        "finalScore": 1.0
+      },
+      "verificationStatus": "VERIFIED",
+      "inferenceExplanation": "",
+      "conflicts": []
+    }
+  ]
+}

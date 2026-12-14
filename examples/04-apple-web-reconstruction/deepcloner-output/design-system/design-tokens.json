@@ -1,0 +1,145 @@
+{
+  "schema": "deepcloner-design-tokens/v1",
+  "generatedAt": "2026-12-14T05:21:07.896867+00:00",
+  "mode": "faithful",
+  "externalProfileApplied": null,
+  "externalProfileAttribution": null,
+  "siteName": "Apple",
+  "cssVariables": {
+    "--r-globalnav-height": "44px",
+    "--r-globalnav-color": "rgba(0, 0, 0, 0.8)",
+    "--r-globalnav-color-hover": "#000000",
+    "--r-globalnav-background-opened": "#fafafc",
+    "--globalnav-background": "rgba(250, 250, 252, 0.8)",
+    "--globalnav-backdrop-filter": "saturate(180%) blur(20px)",
+    "--sk-body-text-color": "#1d1d1f",
+    "--sk-headline-text-color": "#1d1d1f",
+    "--sk-body-background-color": "#ffffff",
+    "--sk-body-link-color": "#0066cc",
+    "--sk-focus-color": "#0071e3",
+    "--sk-fill": "#ffffff",
+    "--sk-fill-secondary": "#fafafc",
+    "--sk-fill-tertiary": "#f5f5f7",
+    "--sk-glyph-gray": "#1d1d1f",
+    "--sk-glyph-gray-secondary": "#6e6e73",
+    "--sk-glyph-gray-tertiary": "#86868b",
+    "--sk-fill-gray-tertiary": "#d2d2d7",
+    "--sk-fill-blue": "#0071e3",
+    "--sk-button-border-radius": "980px",
+    "--hero-content-height": "692px",
+    "--promo-content-height": "580px",
+    "--footer-background": "#f5f5f7",
+    "--footer-border-color": "rgba(0, 0, 0, 0.16)",
+    "--footer-text-color": "rgba(0, 0, 0, 0.56)",
+    "--footer-link-color": "rgba(0, 0, 0, 0.72)",
+    "--footer-directory-title-color": "rgba(0, 0, 0, 0.88)"
+  },
+  "colors": {
+    "light": {
+      "background": "#ffffff",
+      "surface": "#f5f5f7",
+      "text": "#1d1d1f",
+      "primaryAccent": "UNKNOWN",
+      "paletteObserved": [
+        "#ffffff",
+        "#f5f5f7",
+        "#fafafc",
+        "#0071e3"
+      ],
+      "textPaletteObserved": [
+        "#1d1d1f",
+        "#ffffff",
+        "#6e6e73"
+      ]
+    }
+  },
+  "typography": {
+    "primaryFontFamily": "\"SF Pro Display\", \"SF Pro Text\", -apple-system, BlinkMacSystemFont, sans-serif",
+    "familiesObserved": [
+      "\"SF Pro Display\", \"SF Pro Text\", -apple-system, BlinkMacSystemFont, sans-serif"
+    ],
+    "scale": {
+      "h1": "UNKNOWN",
+      "h2": "UNKNOWN",
+      "body": "17px",
+      "button": "UNKNOWN"
+    }
+  },
+  "spacing": {
+    "observedValues": [
+      "12px"
+    ]
+  },
+  "elevationAndShapes": {
+    "radiiObserved": [
+      "980px"
+    ],
+    "bordersObserved": [],
+    "shadowsObserved": []
+  },
+  "components": {
+    "navigation": {
+      "countObserved": 11,
+      "backgroundColor": "#fafafc",
+      "color": "#1d1d1f",
+      "borderRadius": "0px",
+      "border": "0px none",
+      "padding": "0px",
+      "fontSize": "12px",
+      "fontWeight": "400",
+      "boxShadow": "none"
+    },
+    "header": {
+      "countObserved": 11,
+      "backgroundColor": "#fafafc",
+      "color": "#1d1d1f",
+      "borderRadius": "0px",
+      "border": "0px none",
+      "padding": "0px",
+      "fontSize": "12px",
+      "fontWeight": "400",
+      "boxShadow": "none"
+    },
+    "footer": {
+      "countObserved": 11,
+      "backgroundColor": "#f5f5f7",
+      "color": "#6e6e73",
+      "borderRadius": "0px",
+      "border": "0px none",
+      "padding": "0px",
+      "fontSize": "12px",
+      "fontWeight": "400",
+      "boxShadow": "none"
+    }
+  },
+  "responsive": {
+    "mediaQueries": [
+      "(max-width: 734px)",
+      "(max-width: 833px)",
+      "(min-width: 834px)",
+      "(max-width: 1068px)"
+    ],
+    "breakpointsPx": [
+      734,
+      833,
+      834,
+      1068
+    ],
+    "themesObserved": [
+      "light"
+    ]
+  },
+  "evidenceIds": [
+    "ev-a0b9774710bb",
+    "ev-b24909112bd4",
+    "ev-e71a222100d0",
+    "ev-7e50eba92971",
+    "ev-fc14b2b34b88",
+    "ev-8c2bb4ce5517",
+    "ev-3f0ac8ed05f6",
+    "ev-86df1a7c0fd4",
+    "ev-b2d616f04f5f",
+    "ev-2393e319dfe9",
+    "ev-bc4ccb068872"
+  ]
+}

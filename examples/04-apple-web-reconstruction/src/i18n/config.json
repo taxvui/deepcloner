@@ -1,0 +1,34 @@
+{
+  "schema": "deepcloner-i18n-config/v1",
+  "sourceLocale": "en-US",
+  "defaultLocale": "en-US",
+  "fallbackLocale": "en-US",
+  "targetLocales": [
+    "en-US",
+    "es-US"
+  ],
+  "rtlLocales": [],
+  "localeDirections": {
+    "en-US": "ltr",
+    "es-US": "ltr"
+  },
+  "rtlPrimarySubtags": [
+    "ar",
+    "arc",
+    "dv",
+    "fa",
+    "ha",
+    "he",
+    "iw",
+    "khw",
+    "ks",
+    "ku",
+    "ps",
+    "sd",
+    "ug",
+    "ur",
+    "yi"
+  ],
+  "storageKey": "deepcloner.locale",
+  "hardcodedLanguages": false
+}

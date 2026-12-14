@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --r-globalnav-height: 44px;
+  --r-globalnav-color: rgba(0, 0, 0, 0.8);
+  --r-globalnav-color-hover: #000000;
+  --r-globalnav-background-opened: #fafafc;
+  --globalnav-background: rgba(250, 250, 252, 0.82);
+  --globalnav-backdrop-filter: saturate(180%) blur(20px);
+  --sk-body-text-color: #1d1d1f;
+  --sk-headline-text-color: #1d1d1f;
+  --sk-body-background-color: #ffffff;
+  --sk-body-link-color: #0066cc;
+  --sk-focus-color: #0071e3;
+  --sk-fill: #ffffff;
+  --sk-fill-secondary: #fafafc;
+  --sk-fill-tertiary: #f5f5f7;
+  --sk-glyph-gray: #1d1d1f;
+  --sk-glyph-gray-secondary: #6e6e73;
+  --sk-glyph-gray-tertiary: #86868b;
+  --sk-fill-gray-tertiary: #d2d2d7;
+  --sk-fill-blue: #0071e3;
+  --sk-button-border-radius: 980px;
+  --hero-content-height: 692px;
+  --promo-content-height: 580px;
+  --footer-background: #f5f5f7;
+  --footer-border-color: rgba(0, 0, 0, 0.16);
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  overflow-x: hidden;
+  background-color: var(--sk-body-background-color);
+  color: var(--sk-body-text-color);
+  letter-spacing: -0.016em;
+}
+
+.apple-glass-nav {
+  background: var(--globalnav-background);
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+}
+
+.apple-curtain-scrim {
+  background: rgba(232, 232, 237, 0.48);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

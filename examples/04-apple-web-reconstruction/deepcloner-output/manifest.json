@@ -1,0 +1,56 @@
+{
+  "schema": "deepcloner-output-manifest/v2",
+  "generatedAt": "2026-12-14T05:38:20.267009+00:00",
+  "mode": "full",
+  "targetUrl": "https://www.apple.com/",
+  "generatedArtifacts": [
+    "api/api-inventory.json",
+    "assets/asset-inventory.json",
+    "blueprint/architecture.md",
+    "blueprint/interaction-map.md",
+    "blueprint/page-structure.md",
+    "blueprint/responsive-spec.md",
+    "blueprint/routes-map.md",
+    "blueprint/website-overview.md",
+    "design-system/DESIGN.md",
+    "design-system/component-inventory.md",
+    "design-system/design-tokens.json",
+    "design-system/evidence-map.json",
+    "design-system/preview.html",
+    "design-system/theme-spec.md",
+    "design-system/typography.md",
+    "qa/accessibility-report.md",
+    "qa/final-quality-report.md",
+    "qa/performance-report.md",
+    "qa/responsive-report.md",
+    "qa/visual-diff-report.md",
+    "tests/e2e-report.md",
+    "tests/interaction-tests.json",
+    "tests/test-plan.md"
+  ],
+  "omittedArtifacts": [
+    "design-system/preview-dark.html"
+  ],
+  "evidenceIds": [
+    "ev-6eebdc5a3673",
+    "ev-1ff3f16a94f9",
+    "ev-256013da814d",
+    "ev-0f2bf62efc8a",
+    "ev-d3bb094a3924",
+    "ev-fd22487263da",
+    "ev-259d2dc5244a"
+  ],
+  "statuses": {
+    "accessAssessment": "PASS",
+    "routeDiscovery": "PASS",
+    "browserCapture": "PASS",
+    "designIntelligence": "PASS",
+    "i18nAudit": "PASS",
+    "strictFidelity": "PASS",
+    "astCoverage": "PASS",
+    "visualQa": "PASS",
+    "equivalenceVerification": "PASS",
+    "productionBuild": "PASS"
+  },
+  "nonEmptyPolicy": "Only verified/scope-applicable artifacts are written; zero empty stubs or fake reports."
+}
