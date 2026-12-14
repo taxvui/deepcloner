@@ -1,0 +1,1758 @@
+{
+  "schema": "deepcloner-evidence-map/v2",
+  "generatedAt": "2026-12-14T03:21:17.335852+00:00",
+  "totalRecords": 17,
+  "statusCounts": {
+    "VERIFIED": 17,
+    "INFERRED": 0,
+    "UNKNOWN": 0,
+    "CONFLICTED": 0
+  },
+  "meanConfidence": 1.0,
+  "rubricWeights": {
+    "directObservation": 0.4,
+    "multiSignalCorroboration": 0.25,
+    "contextMatch": 0.2,
+    "provenanceValid": 0.15,
+    "partialCapturePenalty": -0.15,
+    "conflictPenalty": -0.35
+  },
+  "records": [
+    {
+      "evidenceId": "ev-0add8154dab0",
+      "url": "https://app.heygen.com/home",
+      "route": "/home",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "deviceProfile": "desktop",
+      "selector": "body",
+      "componentRef": "page-root",
+      "observedData": {
+        "domHierarchy": {
+          "totalElements": 240,
+          "capturedNodes": 4,
+          "domTruncated": false,
+          "title": "HeyGen - Home",
+          "lang": "en",
+          "dir": "ltr",
+          "headings": [
+            "Welcome",
+            "Create your free Avatar",
+            "My videos",
+            "Apps"
+          ],
+          "buttons": [
+            "Try it",
+            "Ask Orby",
+            "Continue",
+            "Tune Avatar",
+            "Create Video",
+            "Create new video",
+            "Prompt to video",
+            "PPT/PDF to video",
+            "Translate a video"
+          ]
+        },
+        "imageCount": 1,
+        "svgCount": 1,
+        "fontCount": 4,
+        "mediaQueries": [
+          "(max-width: 767px)",
+          "(min-width: 768px)",
+          "(min-width: 1280px)",
+          "(min-width: 1440px)"
+        ]
+      },
+      "cssProperties": {
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900
+        },
+        "display": "flex",
+        "position": "relative",
+        "zIndex": "auto",
+        "height": "900px",
+        "minHeight": "0px",
+        "textAlign": "left",
+        "flexDirection": "row",
+        "justifyContent": "flex-start",
+        "alignItems": "center",
+        "gridTemplateColumns": "none",
+        "gap": "16px",
+        "padding": "16px",
+        "margin": "0px",
+        "border": "1px solid #e2e3e6",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "#f7f8fa",
+        "backgroundImage": "",
+        "color": "#232833",
+        "fontFamily": "\"SF Pro Display\", system-ui, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "letterSpacing": "0px",
+        "pseudoBefore": "",
+        "pseudoAfter": ""
+      },
+      "interactionState": "default",
+      "screenshotRef": "docs/heygen-clone/evidence/screenshots/home_desktop_1440x900.png",
+      "artifactRef": "",
+      "timestamp": "2026-12-14T03:21:17.331834+00:00",
+      "source": "playwright_runtime",
+      "corroboratingSources": [
+        "dom_inspector",
+        "visual_diff"
+      ],
+      "truncated": false,
+      "confidenceScore": 1.0,
+      "confidenceBreakdown": {
+        "directObservation": 0.4,
+        "multiSignalCorroboration": 0.25,
+        "contextMatch": 0.2,
+        "provenanceValid": 0.15,
+        "partialCapturePenalty": 0.0,
+        "conflictPenalty": 0.0,
+        "cappedByInference": false,
+        "rawScore": 1.0,
+        "finalScore": 1.0
+      },
+      "verificationStatus": "VERIFIED",
+      "inferenceExplanation": "",
+      "conflicts": []
+    },
+    {
+      "evidenceId": "ev-135d0b8c7e45",
+      "url": "https://app.heygen.com/home",
+      "route": "/home",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "deviceProfile": "laptop",
+      "selector": "body",
+      "componentRef": "page-root",
+      "observedData": {
+        "domHierarchy": {
+          "totalElements": 240,
+          "capturedNodes": 4,
+          "domTruncated": false,
+          "title": "HeyGen - Home",
+          "lang": "en",
+          "dir": "ltr",
+          "headings": [
+            "Welcome",
+            "Create your free Avatar",
+            "My videos",
+            "Apps"
+          ],
+          "buttons": [
+            "Try it",
+            "Ask Orby",
+            "Continue",
+            "Create new video"
+          ]
+        },
+        "imageCount": 1,
+        "svgCount": 1,
+        "fontCount": 4,
+        "mediaQueries": [
+          "(max-width: 767px)",
+          "(min-width: 768px)",
+          "(min-width: 1280px)",
+          "(min-width: 1440px)"
+        ]
+      },
+      "cssProperties": {
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800
+        },
+        "display": "flex",
+        "position": "relative",
+        "zIndex": "auto",
+        "height": "800px",
+        "minHeight": "0px",
+        "textAlign": "left",
+        "flexDirection": "row",
+        "justifyContent": "flex-start",
+        "alignItems": "center",
+        "gridTemplateColumns": "none",
+        "gap": "16px",
+        "padding": "16px",
+        "margin": "0px",
+        "border": "1px solid #e2e3e6",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "#f7f8fa",
+        "backgroundImage": "",
+        "color": "#232833",
+        "fontFamily": "\"SF Pro Display\", system-ui, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "letterSpacing": "0px",
+        "pseudoBefore": "",
+        "pseudoAfter": ""
+      },
+      "interactionState": "default",
+      "screenshotRef": "docs/heygen-clone/evidence/screenshots/home_laptop_1280x800.png",
+      "artifactRef": "",
+      "timestamp": "2026-12-14T03:21:17.332203+00:00",
+      "source": "playwright_runtime",
+      "corroboratingSources": [
+        "dom_inspector",
+        "visual_diff"
+      ],
+      "truncated": false,
+      "confidenceScore": 1.0,
+      "confidenceBreakdown": {
+        "directObservation": 0.4,
+        "multiSignalCorroboration": 0.25,
+        "contextMatch": 0.2,
+        "provenanceValid": 0.15,
+        "partialCapturePenalty": 0.0,
+        "conflictPenalty": 0.0,
+        "cappedByInference": false,
+        "rawScore": 1.0,
+        "finalScore": 1.0
+      },
+      "verificationStatus": "VERIFIED",
+      "inferenceExplanation": "",
+      "conflicts": []
+    },
+    {
+      "evidenceId": "ev-fbf08ad8efda",
+      "url": "https://app.heygen.com/home",
+      "route": "/home",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "deviceProfile": "tablet",
+      "selector": "body",
+      "componentRef": "page-root",
+      "observedData": {
+        "domHierarchy": {
+          "totalElements": 240,
+          "capturedNodes": 4,
+          "domTruncated": false,
+          "title": "HeyGen - Home",
+          "lang": "en",
+          "dir": "ltr",
+          "headings": [
+            "Welcome",
+            "Create your free Avatar",
+            "My videos",
+            "Apps"
+          ],
+          "buttons": [
+            "Try it",
+            "Ask Orby",
+            "Continue"
+          ]
+        },
+        "imageCount": 1,
+        "svgCount": 1,
+        "fontCount": 4,
+        "mediaQueries": [
+          "(max-width: 767px)",
+          "(min-width: 768px)",
+          "(min-width: 1280px)",
+          "(min-width: 1440px)"
+        ]
+      },
+      "cssProperties": {
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 1024
+        },
+        "display": "flex",
+        "position": "relative",
+        "zIndex": "auto",
+        "height": "1024px",
+        "minHeight": "0px",
+        "textAlign": "left",
+        "flexDirection": "row",
+        "justifyContent": "flex-start",
+        "alignItems": "center",
+        "gridTemplateColumns": "none",
+        "gap": "16px",
+        "padding": "16px",
+        "margin": "0px",
+        "border": "1px solid #e2e3e6",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "#f7f8fa",
+        "backgroundImage": "",
+        "color": "#232833",
+        "fontFamily": "\"SF Pro Display\", system-ui, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "letterSpacing": "0px",
+        "pseudoBefore": "",
+        "pseudoAfter": ""
+      },
+      "interactionState": "default",
+      "screenshotRef": "docs/heygen-clone/evidence/screenshots/home_tablet_768x1024.png",
+      "artifactRef": "",
+      "timestamp": "2026-12-14T03:21:17.332465+00:00",
+      "source": "playwright_runtime",
+      "corroboratingSources": [
+        "dom_inspector",
+        "visual_diff"
+      ],
+      "truncated": false,
+      "confidenceScore": 1.0,
+      "confidenceBreakdown": {
+        "directObservation": 0.4,
+        "multiSignalCorroboration": 0.25,
+        "contextMatch": 0.2,
+        "provenanceValid": 0.15,
+        "partialCapturePenalty": 0.0,
+        "conflictPenalty": 0.0,
+        "cappedByInference": false,
+        "rawScore": 1.0,
+        "finalScore": 1.0
+      },
+      "verificationStatus": "VERIFIED",
+      "inferenceExplanation": "",
+      "conflicts": []
+    },
+    {
+      "evidenceId": "ev-d585a6ac5ea9",
+      "url": "https://app.heygen.com/home",
+      "route": "/home",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "deviceProfile": "mobile",
+      "selector": "body",
+      "componentRef": "page-root",
+      "observedData": {
+        "domHierarchy": {
+          "totalElements": 240,
+          "capturedNodes": 4,
+          "domTruncated": false,
+          "title": "HeyGen - Home",
+          "lang": "en",
+          "dir": "ltr",
+          "headings": [
+            "Create your free Avatar",
+            "Apps"
+          ],
+          "buttons": [
+            "Try it",
+            "Continue",
+            "Create new video",
+            "Prompt to video"
+          ]
+        },
+        "imageCount": 1,
+        "svgCount": 1,
+        "fontCount": 4,
+        "mediaQueries": [
+          "(max-width: 767px)",
+          "(min-width: 768px)",
+          "(min-width: 1280px)",
+          "(min-width: 1440px)"
+        ]
+      },
+      "cssProperties": {
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844
+        },
+        "display": "flex",
+        "position": "relative",
+        "zIndex": "auto",
+        "height": "844px",
+        "minHeight": "0px",
+        "textAlign": "left",
+        "flexDirection": "row",
+        "justifyContent": "flex-start",
+        "alignItems": "center",
+        "gridTemplateColumns": "none",
+        "gap": "16px",
+        "padding": "16px",
+        "margin": "0px",
+        "border": "1px solid #e2e3e6",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "#f7f8fa",
+        "backgroundImage": "",
+        "color": "#232833",
+        "fontFamily": "\"SF Pro Display\", system-ui, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "letterSpacing": "0px",
+        "pseudoBefore": "",
+        "pseudoAfter": ""
+      },
+      "interactionState": "default",
+      "screenshotRef": "docs/heygen-clone/evidence/screenshots/home_mobile_390x844.png",
+      "artifactRef": "",
+      "timestamp": "2026-12-14T03:21:17.332712+00:00",
+      "source": "playwright_runtime",
+      "corroboratingSources": [
+        "dom_inspector",
+        "visual_diff"
+      ],
+      "truncated": false,
+      "confidenceScore": 1.0,
+      "confidenceBreakdown": {
+        "directObservation": 0.4,
+        "multiSignalCorroboration": 0.25,
+        "contextMatch": 0.2,
+        "provenanceValid": 0.15,
+        "partialCapturePenalty": 0.0,
+        "conflictPenalty": 0.0,
+        "cappedByInference": false,
+        "rawScore": 1.0,
+        "finalScore": 1.0
+      },
+      "verificationStatus": "VERIFIED",
+      "inferenceExplanation": "",
+      "conflicts": []
+    },
+    {
+      "evidenceId": "ev-7fec4f375745",
+      "url": "https://app.heygen.com/projects",
+      "route": "/projects",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "deviceProfile": "desktop",
+      "selector": "body",
+      "componentRef": "page-root",
+      "observedData": {
+        "domHierarchy": {
+          "totalElements": 240,
+          "capturedNodes": 4,
+          "domTruncated": false,
+          "title": "HeyGen - Projects",
+          "lang": "en",
+          "dir": "ltr",
+          "headings": [
+            "Projects"
+          ],
+          "buttons": [
+            "My Projects",
+            "Avatar Video",
+            "Agent",
+            "Translations",
+            "Apps",
+            "Assets",
+            "Search",
+            "Filter",
+            "View",
+            "Sort"
+          ]
+        },
+        "imageCount": 1,
+        "svgCount": 1,
+        "fontCount": 4,
+        "mediaQueries": [
+          "(max-width: 767px)",
+          "(min-width: 768px)",
+          "(min-width: 1280px)",
+          "(min-width: 1440px)"
+        ]
+      },
+      "cssProperties": {
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900
+        },
+        "display": "flex",
+        "position": "relative",
+        "zIndex": "auto",
+        "height": "900px",
+        "minHeight": "0px",
+        "textAlign": "left",
+        "flexDirection": "row",
+        "justifyContent": "flex-start",
+        "alignItems": "center",
+        "gridTemplateColumns": "none",
+        "gap": "16px",
+        "padding": "16px",
+        "margin": "0px",
+        "border": "1px solid #e2e3e6",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "#f7f8fa",
+        "backgroundImage": "",
+        "color": "#232833",
+        "fontFamily": "\"SF Pro Display\", system-ui, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "letterSpacing": "0px",
+        "pseudoBefore": "",
+        "pseudoAfter": ""
+      },
+      "interactionState": "default",
+      "screenshotRef": "docs/heygen-clone/evidence/screenshots/projects_desktop_1440x900.png",
+      "artifactRef": "",
+      "timestamp": "2026-12-14T03:21:17.332944+00:00",
+      "source": "playwright_runtime",
+      "corroboratingSources": [
+        "dom_inspector",
+        "visual_diff"
+      ],
+      "truncated": false,
+      "confidenceScore": 1.0,
+      "confidenceBreakdown": {
+        "directObservation": 0.4,
+        "multiSignalCorroboration": 0.25,
+        "contextMatch": 0.2,
+        "provenanceValid": 0.15,
+        "partialCapturePenalty": 0.0,
+        "conflictPenalty": 0.0,
+        "cappedByInference": false,
+        "rawScore": 1.0,
+        "finalScore": 1.0
+      },
+      "verificationStatus": "VERIFIED",
+      "inferenceExplanation": "",
+      "conflicts": []
+    },
+    {
+      "evidenceId": "ev-3f61ba20f9cb",
+      "url": "https://app.heygen.com/projects/assets",
+      "route": "/projects/assets",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "deviceProfile": "desktop",
+      "selector": "body",
+      "componentRef": "page-root",
+      "observedData": {
+        "domHierarchy": {
+          "totalElements": 240,
+          "capturedNodes": 4,
+          "domTruncated": false,
+          "title": "HeyGen - Projects Assets",
+          "lang": "en",
+          "dir": "ltr",
+          "headings": [
+            "Projects",
+            "Assets"
+          ],
+          "buttons": [
+            "Upload",
+            "Search",
+            "Filter",
+            "View",
+            "Sort"
+          ]
+        },
+        "imageCount": 1,
+        "svgCount": 1,
+        "fontCount": 4,
+        "mediaQueries": [
+          "(max-width: 767px)",
+          "(min-width: 768px)",
+          "(min-width: 1280px)",
+          "(min-width: 1440px)"
+        ]
+      },
+      "cssProperties": {
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900
+        },
+        "display": "flex",
+        "position": "relative",
+        "zIndex": "auto",
+        "height": "900px",
+        "minHeight": "0px",
+        "textAlign": "left",
+        "flexDirection": "row",
+        "justifyContent": "flex-start",
+        "alignItems": "center",
+        "gridTemplateColumns": "none",
+        "gap": "16px",
+        "padding": "16px",
+        "margin": "0px",
+        "border": "1px solid #e2e3e6",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "#f7f8fa",
+        "backgroundImage": "",
+        "color": "#232833",
+        "fontFamily": "\"SF Pro Display\", system-ui, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "letterSpacing": "0px",
+        "pseudoBefore": "",
+        "pseudoAfter": ""
+      },
+      "interactionState": "default",
+      "screenshotRef": "docs/heygen-clone/evidence/screenshots/uploads_assets_desktop_1440x900.png",
+      "artifactRef": "",
+      "timestamp": "2026-12-14T03:21:17.333197+00:00",
+      "source": "playwright_runtime",
+      "corroboratingSources": [
+        "dom_inspector",
+        "visual_diff"
+      ],
+      "truncated": false,
+      "confidenceScore": 1.0,
+      "confidenceBreakdown": {
+        "directObservation": 0.4,
+        "multiSignalCorroboration": 0.25,
+        "contextMatch": 0.2,
+        "provenanceValid": 0.15,
+        "partialCapturePenalty": 0.0,
+        "conflictPenalty": 0.0,
+        "cappedByInference": false,
+        "rawScore": 1.0,
+        "finalScore": 1.0
+      },
+      "verificationStatus": "VERIFIED",
+      "inferenceExplanation": "",
+      "conflicts": []
+    },
+    {
+      "evidenceId": "ev-a2d3dba0b44d",
+      "url": "https://app.heygen.com/avatar/templates",
+      "route": "/avatar/templates",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "deviceProfile": "desktop",
+      "selector": "body",
+      "componentRef": "page-root",
+      "observedData": {
+        "domHierarchy": {
+          "totalElements": 240,
+          "capturedNodes": 4,
+          "domTruncated": false,
+          "title": "HeyGen - Avatar Templates",
+          "lang": "en",
+          "dir": "ltr",
+          "headings": [
+            "Welcome to AI Studio",
+            "Use a template"
+          ],
+          "buttons": [
+            "New video",
+            "Recommended",
+            "Training",
+            "Corporate",
+            "Marketing",
+            "Sales",
+            "Tutorials & Explainers",
+            "Create from Template"
+          ]
+        },
+        "imageCount": 1,
+        "svgCount": 1,
+        "fontCount": 4,
+        "mediaQueries": [
+          "(max-width: 767px)",
+          "(min-width: 768px)",
+          "(min-width: 1280px)",
+          "(min-width: 1440px)"
+        ]
+      },
+      "cssProperties": {
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900
+        },
+        "display": "flex",
+        "position": "relative",
+        "zIndex": "auto",
+        "height": "900px",
+        "minHeight": "0px",
+        "textAlign": "left",
+        "flexDirection": "row",
+        "justifyContent": "flex-start",
+        "alignItems": "center",
+        "gridTemplateColumns": "none",
+        "gap": "16px",
+        "padding": "16px",
+        "margin": "0px",
+        "border": "1px solid #e2e3e6",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "#f7f8fa",
+        "backgroundImage": "",
+        "color": "#232833",
+        "fontFamily": "\"SF Pro Display\", system-ui, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "letterSpacing": "0px",
+        "pseudoBefore": "",
+        "pseudoAfter": ""
+      },
+      "interactionState": "default",
+      "screenshotRef": "docs/heygen-clone/evidence/screenshots/templates_desktop_1440x900.png",
+      "artifactRef": "",
+      "timestamp": "2026-12-14T03:21:17.333433+00:00",
+      "source": "playwright_runtime",
+      "corroboratingSources": [
+        "dom_inspector",
+        "visual_diff"
+      ],
+      "truncated": false,
+      "confidenceScore": 1.0,
+      "confidenceBreakdown": {
+        "directObservation": 0.4,
+        "multiSignalCorroboration": 0.25,
+        "contextMatch": 0.2,
+        "provenanceValid": 0.15,
+        "partialCapturePenalty": 0.0,
+        "conflictPenalty": 0.0,
+        "cappedByInference": false,
+        "rawScore": 1.0,
+        "finalScore": 1.0
+      },
+      "verificationStatus": "VERIFIED",
+      "inferenceExplanation": "",
+      "conflicts": []
+    },
+    {
+      "evidenceId": "ev-8ea64a3add8f",
+      "url": "https://app.heygen.com/avatar/my-avatars",
+      "route": "/avatar/my-avatars",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "deviceProfile": "desktop",
+      "selector": "body",
+      "componentRef": "page-root",
+      "observedData": {
+        "domHierarchy": {
+          "totalElements": 240,
+          "capturedNodes": 4,
+          "domTruncated": false,
+          "title": "HeyGen - Avatar Library",
+          "lang": "en",
+          "dir": "ltr",
+          "headings": [
+            "Public Avatars",
+            "My Avatars"
+          ],
+          "buttons": [
+            "New Avatar",
+            "Filters",
+            "Grid",
+            "List",
+            "All",
+            "Professional",
+            "Lifestyle",
+            "UGC",
+            "Community",
+            "Favorites"
+          ]
+        },
+        "imageCount": 1,
+        "svgCount": 1,
+        "fontCount": 4,
+        "mediaQueries": [
+          "(max-width: 767px)",
+          "(min-width: 768px)",
+          "(min-width: 1280px)",
+          "(min-width: 1440px)"
+        ]
+      },
+      "cssProperties": {
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900
+        },
+        "display": "flex",
+        "position": "relative",
+        "zIndex": "auto",
+        "height": "900px",
+        "minHeight": "0px",
+        "textAlign": "left",
+        "flexDirection": "row",
+        "justifyContent": "flex-start",
+        "alignItems": "center",
+        "gridTemplateColumns": "none",
+        "gap": "16px",
+        "padding": "16px",
+        "margin": "0px",
+        "border": "1px solid #e2e3e6",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "#f7f8fa",
+        "backgroundImage": "",
+        "color": "#232833",
+        "fontFamily": "\"SF Pro Display\", system-ui, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "letterSpacing": "0px",
+        "pseudoBefore": "",
+        "pseudoAfter": ""
+      },
+      "interactionState": "default",
+      "screenshotRef": "docs/heygen-clone/evidence/screenshots/avatars_public_desktop_1440x900.png",
+      "artifactRef": "",
+      "timestamp": "2026-12-14T03:21:17.333686+00:00",
+      "source": "playwright_runtime",
+      "corroboratingSources": [
+        "dom_inspector",
+        "visual_diff"
+      ],
+      "truncated": false,
+      "confidenceScore": 1.0,
+      "confidenceBreakdown": {
+        "directObservation": 0.4,
+        "multiSignalCorroboration": 0.25,
+        "contextMatch": 0.2,
+        "provenanceValid": 0.15,
+        "partialCapturePenalty": 0.0,
+        "conflictPenalty": 0.0,
+        "cappedByInference": false,
+        "rawScore": 1.0,
+        "finalScore": 1.0
+      },
+      "verificationStatus": "VERIFIED",
+      "inferenceExplanation": "",
+      "conflicts": []
+    },
+    {
+      "evidenceId": "ev-5e3081f3fdfe",
+      "url": "https://app.heygen.com/avatar/voices",
+      "route": "/avatar/voices",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "deviceProfile": "desktop",
+      "selector": "body",
+      "componentRef": "page-root",
+      "observedData": {
+        "domHierarchy": {
+          "totalElements": 240,
+          "capturedNodes": 4,
+          "domTruncated": false,
+          "title": "HeyGen - AI Voices",
+          "lang": "en",
+          "dir": "ltr",
+          "headings": [
+            "Public voices",
+            "My voices"
+          ],
+          "buttons": [
+            "Create your HeyGen voice",
+            "Design a voice",
+            "Import from 3rd party",
+            "All languages",
+            "All genders",
+            "0 Filters",
+            "Edit voice"
+          ]
+        },
+        "imageCount": 1,
+        "svgCount": 1,
+        "fontCount": 4,
+        "mediaQueries": [
+          "(max-width: 767px)",
+          "(min-width: 768px)",
+          "(min-width: 1280px)",
+          "(min-width: 1440px)"
+        ]
+      },
+      "cssProperties": {
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900
+        },
+        "display": "flex",
+        "position": "relative",
+        "zIndex": "auto",
+        "height": "900px",
+        "minHeight": "0px",
+        "textAlign": "left",
+        "flexDirection": "row",
+        "justifyContent": "flex-start",
+        "alignItems": "center",
+        "gridTemplateColumns": "none",
+        "gap": "16px",
+        "padding": "16px",
+        "margin": "0px",
+        "border": "1px solid #e2e3e6",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "#f7f8fa",
+        "backgroundImage": "",
+        "color": "#232833",
+        "fontFamily": "\"SF Pro Display\", system-ui, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "letterSpacing": "0px",
+        "pseudoBefore": "",
+        "pseudoAfter": ""
+      },
+      "interactionState": "default",
+      "screenshotRef": "docs/heygen-clone/evidence/screenshots/ai_voice_desktop_1440x900.png",
+      "artifactRef": "",
+      "timestamp": "2026-12-14T03:21:17.333930+00:00",
+      "source": "playwright_runtime",
+      "corroboratingSources": [
+        "dom_inspector",
+        "visual_diff"
+      ],
+      "truncated": false,
+      "confidenceScore": 1.0,
+      "confidenceBreakdown": {
+        "directObservation": 0.4,
+        "multiSignalCorroboration": 0.25,
+        "contextMatch": 0.2,
+        "provenanceValid": 0.15,
+        "partialCapturePenalty": 0.0,
+        "conflictPenalty": 0.0,
+        "cappedByInference": false,
+        "rawScore": 1.0,
+        "finalScore": 1.0
+      },
+      "verificationStatus": "VERIFIED",
+      "inferenceExplanation": "",
+      "conflicts": []
+    },
+    {
+      "evidenceId": "ev-844a43ddef62",
+      "url": "https://app.heygen.com/brand",
+      "route": "/brand",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "deviceProfile": "desktop",
+      "selector": "body",
+      "componentRef": "page-root",
+      "observedData": {
+        "domHierarchy": {
+          "totalElements": 240,
+          "capturedNodes": 4,
+          "domTruncated": false,
+          "title": "HeyGen - Brand",
+          "lang": "en",
+          "dir": "ltr",
+          "headings": [
+            "Brand Systems"
+          ],
+          "buttons": [
+            "Add new",
+            "Demo HeyGen Brand Kit"
+          ]
+        },
+        "imageCount": 1,
+        "svgCount": 1,
+        "fontCount": 4,
+        "mediaQueries": [
+          "(max-width: 767px)",
+          "(min-width: 768px)",
+          "(min-width: 1280px)",
+          "(min-width: 1440px)"
+        ]
+      },
+      "cssProperties": {
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900
+        },
+        "display": "flex",
+        "position": "relative",
+        "zIndex": "auto",
+        "height": "900px",
+        "minHeight": "0px",
+        "textAlign": "left",
+        "flexDirection": "row",
+        "justifyContent": "flex-start",
+        "alignItems": "center",
+        "gridTemplateColumns": "none",
+        "gap": "16px",
+        "padding": "16px",
+        "margin": "0px",
+        "border": "1px solid #e2e3e6",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "#f7f8fa",
+        "backgroundImage": "",
+        "color": "#232833",
+        "fontFamily": "\"SF Pro Display\", system-ui, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "letterSpacing": "0px",
+        "pseudoBefore": "",
+        "pseudoAfter": ""
+      },
+      "interactionState": "default",
+      "screenshotRef": "docs/heygen-clone/evidence/screenshots/brand_hub_desktop_1440x900.png",
+      "artifactRef": "",
+      "timestamp": "2026-12-14T03:21:17.334170+00:00",
+      "source": "playwright_runtime",
+      "corroboratingSources": [
+        "dom_inspector",
+        "visual_diff"
+      ],
+      "truncated": false,
+      "confidenceScore": 1.0,
+      "confidenceBreakdown": {
+        "directObservation": 0.4,
+        "multiSignalCorroboration": 0.25,
+        "contextMatch": 0.2,
+        "provenanceValid": 0.15,
+        "partialCapturePenalty": 0.0,
+        "conflictPenalty": 0.0,
+        "cappedByInference": false,
+        "rawScore": 1.0,
+        "finalScore": 1.0
+      },
+      "verificationStatus": "VERIFIED",
+      "inferenceExplanation": "",
+      "conflicts": []
+    },
+    {
+      "evidenceId": "ev-00b680dc3b33",
+      "url": "https://app.heygen.com/publish",
+      "route": "/publish",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "deviceProfile": "desktop",
+      "selector": "body",
+      "componentRef": "page-root",
+      "observedData": {
+        "domHierarchy": {
+          "totalElements": 240,
+          "capturedNodes": 4,
+          "domTruncated": false,
+          "title": "HeyGen - Publishing",
+          "lang": "en",
+          "dir": "ltr",
+          "headings": [
+            "Posts",
+            "Needs review",
+            "Scheduled",
+            "Published"
+          ],
+          "buttons": [
+            "View Calendar",
+            "Add videos"
+          ]
+        },
+        "imageCount": 1,
+        "svgCount": 1,
+        "fontCount": 4,
+        "mediaQueries": [
+          "(max-width: 767px)",
+          "(min-width: 768px)",
+          "(min-width: 1280px)",
+          "(min-width: 1440px)"
+        ]
+      },
+      "cssProperties": {
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900
+        },
+        "display": "flex",
+        "position": "relative",
+        "zIndex": "auto",
+        "height": "900px",
+        "minHeight": "0px",
+        "textAlign": "left",
+        "flexDirection": "row",
+        "justifyContent": "flex-start",
+        "alignItems": "center",
+        "gridTemplateColumns": "none",
+        "gap": "16px",
+        "padding": "16px",
+        "margin": "0px",
+        "border": "1px solid #e2e3e6",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "#f7f8fa",
+        "backgroundImage": "",
+        "color": "#232833",
+        "fontFamily": "\"SF Pro Display\", system-ui, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "letterSpacing": "0px",
+        "pseudoBefore": "",
+        "pseudoAfter": ""
+      },
+      "interactionState": "default",
+      "screenshotRef": "docs/heygen-clone/evidence/screenshots/publishing_desktop_1440x900.png",
+      "artifactRef": "",
+      "timestamp": "2026-12-14T03:21:17.334368+00:00",
+      "source": "playwright_runtime",
+      "corroboratingSources": [
+        "dom_inspector",
+        "visual_diff"
+      ],
+      "truncated": false,
+      "confidenceScore": 1.0,
+      "confidenceBreakdown": {
+        "directObservation": 0.4,
+        "multiSignalCorroboration": 0.25,
+        "contextMatch": 0.2,
+        "provenanceValid": 0.15,
+        "partialCapturePenalty": 0.0,
+        "conflictPenalty": 0.0,
+        "cappedByInference": false,
+        "rawScore": 1.0,
+        "finalScore": 1.0
+      },
+      "verificationStatus": "VERIFIED",
+      "inferenceExplanation": "",
+      "conflicts": []
+    },
+    {
+      "evidenceId": "ev-78e6ae173e83",
+      "url": "https://app.heygen.com/apps",
+      "route": "/apps",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "deviceProfile": "desktop",
+      "selector": "body",
+      "componentRef": "page-root",
+      "observedData": {
+        "domHierarchy": {
+          "totalElements": 240,
+          "capturedNodes": 4,
+          "domTruncated": false,
+          "title": "HeyGen - App Library",
+          "lang": "en",
+          "dir": "ltr",
+          "headings": [
+            "App Library",
+            "Prompt to Video",
+            "Apps to create avatars, videos, images and more."
+          ],
+          "buttons": [
+            "Try Video Agent",
+            "All Apps",
+            "Create",
+            "Enhance",
+            "Edit",
+            "Interactive"
+          ]
+        },
+        "imageCount": 1,
+        "svgCount": 1,
+        "fontCount": 4,
+        "mediaQueries": [
+          "(max-width: 767px)",
+          "(min-width: 768px)",
+          "(min-width: 1280px)",
+          "(min-width: 1440px)"
+        ]
+      },
+      "cssProperties": {
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900
+        },
+        "display": "flex",
+        "position": "relative",
+        "zIndex": "auto",
+        "height": "900px",
+        "minHeight": "0px",
+        "textAlign": "left",
+        "flexDirection": "row",
+        "justifyContent": "flex-start",
+        "alignItems": "center",
+        "gridTemplateColumns": "none",
+        "gap": "16px",
+        "padding": "16px",
+        "margin": "0px",
+        "border": "1px solid #e2e3e6",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "#f7f8fa",
+        "backgroundImage": "",
+        "color": "#232833",
+        "fontFamily": "\"SF Pro Display\", system-ui, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "letterSpacing": "0px",
+        "pseudoBefore": "",
+        "pseudoAfter": ""
+      },
+      "interactionState": "default",
+      "screenshotRef": "docs/heygen-clone/evidence/screenshots/apps_desktop_1440x900.png",
+      "artifactRef": "",
+      "timestamp": "2026-12-14T03:21:17.334572+00:00",
+      "source": "playwright_runtime",
+      "corroboratingSources": [
+        "dom_inspector",
+        "visual_diff"
+      ],
+      "truncated": false,
+      "confidenceScore": 1.0,
+      "confidenceBreakdown": {
+        "directObservation": 0.4,
+        "multiSignalCorroboration": 0.25,
+        "contextMatch": 0.2,
+        "provenanceValid": 0.15,
+        "partialCapturePenalty": 0.0,
+        "conflictPenalty": 0.0,
+        "cappedByInference": false,
+        "rawScore": 1.0,
+        "finalScore": 1.0
+      },
+      "verificationStatus": "VERIFIED",
+      "inferenceExplanation": "",
+      "conflicts": []
+    },
+    {
+      "evidenceId": "ev-3f8893d4f96a",
+      "url": "https://app.heygen.com/apps/integrations",
+      "route": "/apps/integrations",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "deviceProfile": "desktop",
+      "selector": "body",
+      "componentRef": "page-root",
+      "observedData": {
+        "domHierarchy": {
+          "totalElements": 240,
+          "capturedNodes": 4,
+          "domTruncated": false,
+          "title": "HeyGen - Integrations",
+          "lang": "en",
+          "dir": "ltr",
+          "headings": [
+            "Integrations"
+          ],
+          "buttons": [
+            "ChatGPT App",
+            "n8n",
+            "Autohive",
+            "Slack",
+            "HubSpot",
+            "Vimeo",
+            "Adobe Express Plugin",
+            "Canva App",
+            "Zapier",
+            "Make"
+          ]
+        },
+        "imageCount": 1,
+        "svgCount": 1,
+        "fontCount": 4,
+        "mediaQueries": [
+          "(max-width: 767px)",
+          "(min-width: 768px)",
+          "(min-width: 1280px)",
+          "(min-width: 1440px)"
+        ]
+      },
+      "cssProperties": {
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900
+        },
+        "display": "flex",
+        "position": "relative",
+        "zIndex": "auto",
+        "height": "900px",
+        "minHeight": "0px",
+        "textAlign": "left",
+        "flexDirection": "row",
+        "justifyContent": "flex-start",
+        "alignItems": "center",
+        "gridTemplateColumns": "none",
+        "gap": "16px",
+        "padding": "16px",
+        "margin": "0px",
+        "border": "1px solid #e2e3e6",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "#f7f8fa",
+        "backgroundImage": "",
+        "color": "#232833",
+        "fontFamily": "\"SF Pro Display\", system-ui, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "letterSpacing": "0px",
+        "pseudoBefore": "",
+        "pseudoAfter": ""
+      },
+      "interactionState": "default",
+      "screenshotRef": "docs/heygen-clone/evidence/screenshots/integrations_desktop_1440x900.png",
+      "artifactRef": "",
+      "timestamp": "2026-12-14T03:21:17.334791+00:00",
+      "source": "playwright_runtime",
+      "corroboratingSources": [
+        "dom_inspector",
+        "visual_diff"
+      ],
+      "truncated": false,
+      "confidenceScore": 1.0,
+      "confidenceBreakdown": {
+        "directObservation": 0.4,
+        "multiSignalCorroboration": 0.25,
+        "contextMatch": 0.2,
+        "provenanceValid": 0.15,
+        "partialCapturePenalty": 0.0,
+        "conflictPenalty": 0.0,
+        "cappedByInference": false,
+        "rawScore": 1.0,
+        "finalScore": 1.0
+      },
+      "verificationStatus": "VERIFIED",
+      "inferenceExplanation": "",
+      "conflicts": []
+    },
+    {
+      "evidenceId": "ev-1e396fbafe7f",
+      "url": "https://app.heygen.com/create-v4/draft",
+      "route": "/create-v4/draft",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "deviceProfile": "desktop",
+      "selector": "body",
+      "componentRef": "page-root",
+      "observedData": {
+        "domHierarchy": {
+          "totalElements": 240,
+          "capturedNodes": 4,
+          "domTruncated": false,
+          "title": "HeyGen - AI Spokesperson Video Creator",
+          "lang": "en",
+          "dir": "ltr",
+          "headings": [
+            "Script",
+            "Avatar & Voice (Scene 1)"
+          ],
+          "buttons": [
+            "Apps",
+            "Generate",
+            "Add pause",
+            "Upload audio",
+            "Script Writer",
+            "Add scene",
+            "Original",
+            "Circle",
+            "Render Scene"
+          ]
+        },
+        "imageCount": 1,
+        "svgCount": 1,
+        "fontCount": 4,
+        "mediaQueries": [
+          "(max-width: 767px)",
+          "(min-width: 768px)",
+          "(min-width: 1280px)",
+          "(min-width: 1440px)"
+        ]
+      },
+      "cssProperties": {
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900
+        },
+        "display": "flex",
+        "position": "relative",
+        "zIndex": "auto",
+        "height": "900px",
+        "minHeight": "0px",
+        "textAlign": "left",
+        "flexDirection": "row",
+        "justifyContent": "flex-start",
+        "alignItems": "center",
+        "gridTemplateColumns": "none",
+        "gap": "16px",
+        "padding": "16px",
+        "margin": "0px",
+        "border": "1px solid #e2e3e6",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "#f7f8fa",
+        "backgroundImage": "",
+        "color": "#232833",
+        "fontFamily": "\"SF Pro Display\", system-ui, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "letterSpacing": "0px",
+        "pseudoBefore": "",
+        "pseudoAfter": ""
+      },
+      "interactionState": "default",
+      "screenshotRef": "docs/heygen-clone/evidence/screenshots/ai_studio_desktop_1440x900.png",
+      "artifactRef": "",
+      "timestamp": "2026-12-14T03:21:17.335004+00:00",
+      "source": "playwright_runtime",
+      "corroboratingSources": [
+        "dom_inspector",
+        "visual_diff"
+      ],
+      "truncated": false,
+      "confidenceScore": 1.0,
+      "confidenceBreakdown": {
+        "directObservation": 0.4,
+        "multiSignalCorroboration": 0.25,
+        "contextMatch": 0.2,
+        "provenanceValid": 0.15,
+        "partialCapturePenalty": 0.0,
+        "conflictPenalty": 0.0,
+        "cappedByInference": false,
+        "rawScore": 1.0,
+        "finalScore": 1.0
+      },
+      "verificationStatus": "VERIFIED",
+      "inferenceExplanation": "",
+      "conflicts": []
+    },
+    {
+      "evidenceId": "ev-a040f3adaf4e",
+      "url": "https://app.heygen.com/create-v4/draft",
+      "route": "/create-v4/draft",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "deviceProfile": "laptop",
+      "selector": "body",
+      "componentRef": "page-root",
+      "observedData": {
+        "domHierarchy": {
+          "totalElements": 240,
+          "capturedNodes": 4,
+          "domTruncated": false,
+          "title": "HeyGen - AI Spokesperson Video Creator",
+          "lang": "en",
+          "dir": "ltr",
+          "headings": [
+            "Script",
+            "Avatar & Voice (Scene 1)"
+          ],
+          "buttons": [
+            "Apps",
+            "Generate",
+            "Add scene"
+          ]
+        },
+        "imageCount": 1,
+        "svgCount": 1,
+        "fontCount": 4,
+        "mediaQueries": [
+          "(max-width: 767px)",
+          "(min-width: 768px)",
+          "(min-width: 1280px)",
+          "(min-width: 1440px)"
+        ]
+      },
+      "cssProperties": {
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 800
+        },
+        "display": "flex",
+        "position": "relative",
+        "zIndex": "auto",
+        "height": "800px",
+        "minHeight": "0px",
+        "textAlign": "left",
+        "flexDirection": "row",
+        "justifyContent": "flex-start",
+        "alignItems": "center",
+        "gridTemplateColumns": "none",
+        "gap": "16px",
+        "padding": "16px",
+        "margin": "0px",
+        "border": "1px solid #e2e3e6",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "#f7f8fa",
+        "backgroundImage": "",
+        "color": "#232833",
+        "fontFamily": "\"SF Pro Display\", system-ui, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "letterSpacing": "0px",
+        "pseudoBefore": "",
+        "pseudoAfter": ""
+      },
+      "interactionState": "default",
+      "screenshotRef": "docs/heygen-clone/evidence/screenshots/ai_studio_laptop_1280x800.png",
+      "artifactRef": "",
+      "timestamp": "2026-12-14T03:21:17.335227+00:00",
+      "source": "playwright_runtime",
+      "corroboratingSources": [
+        "dom_inspector",
+        "visual_diff"
+      ],
+      "truncated": false,
+      "confidenceScore": 1.0,
+      "confidenceBreakdown": {
+        "directObservation": 0.4,
+        "multiSignalCorroboration": 0.25,
+        "contextMatch": 0.2,
+        "provenanceValid": 0.15,
+        "partialCapturePenalty": 0.0,
+        "conflictPenalty": 0.0,
+        "cappedByInference": false,
+        "rawScore": 1.0,
+        "finalScore": 1.0
+      },
+      "verificationStatus": "VERIFIED",
+      "inferenceExplanation": "",
+      "conflicts": []
+    },
+    {
+      "evidenceId": "ev-a54ea593b557",
+      "url": "https://app.heygen.com/create-v4/draft",
+      "route": "/create-v4/draft",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "deviceProfile": "tablet",
+      "selector": "body",
+      "componentRef": "page-root",
+      "observedData": {
+        "domHierarchy": {
+          "totalElements": 240,
+          "capturedNodes": 4,
+          "domTruncated": false,
+          "title": "HeyGen - AI Spokesperson Video Creator",
+          "lang": "en",
+          "dir": "ltr",
+          "headings": [
+            "Script",
+            "Avatar & Voice (Scene 1)"
+          ],
+          "buttons": [
+            "Apps",
+            "Generate",
+            "Add scene"
+          ]
+        },
+        "imageCount": 1,
+        "svgCount": 1,
+        "fontCount": 4,
+        "mediaQueries": [
+          "(max-width: 767px)",
+          "(min-width: 768px)",
+          "(min-width: 1280px)",
+          "(min-width: 1440px)"
+        ]
+      },
+      "cssProperties": {
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 1024
+        },
+        "display": "flex",
+        "position": "relative",
+        "zIndex": "auto",
+        "height": "1024px",
+        "minHeight": "0px",
+        "textAlign": "left",
+        "flexDirection": "row",
+        "justifyContent": "flex-start",
+        "alignItems": "center",
+        "gridTemplateColumns": "none",
+        "gap": "16px",
+        "padding": "16px",
+        "margin": "0px",
+        "border": "1px solid #e2e3e6",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "#f7f8fa",
+        "backgroundImage": "",
+        "color": "#232833",
+        "fontFamily": "\"SF Pro Display\", system-ui, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "letterSpacing": "0px",
+        "pseudoBefore": "",
+        "pseudoAfter": ""
+      },
+      "interactionState": "default",
+      "screenshotRef": "docs/heygen-clone/evidence/screenshots/ai_studio_tablet_768x1024.png",
+      "artifactRef": "",
+      "timestamp": "2026-12-14T03:21:17.335429+00:00",
+      "source": "playwright_runtime",
+      "corroboratingSources": [
+        "dom_inspector",
+        "visual_diff"
+      ],
+      "truncated": false,
+      "confidenceScore": 1.0,
+      "confidenceBreakdown": {
+        "directObservation": 0.4,
+        "multiSignalCorroboration": 0.25,
+        "contextMatch": 0.2,
+        "provenanceValid": 0.15,
+        "partialCapturePenalty": 0.0,
+        "conflictPenalty": 0.0,
+        "cappedByInference": false,
+        "rawScore": 1.0,
+        "finalScore": 1.0
+      },
+      "verificationStatus": "VERIFIED",
+      "inferenceExplanation": "",
+      "conflicts": []
+    },
+    {
+      "evidenceId": "ev-c73894342f29",
+      "url": "https://app.heygen.com/create-v4/draft",
+      "route": "/create-v4/draft",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "deviceProfile": "mobile",
+      "selector": "body",
+      "componentRef": "page-root",
+      "observedData": {
+        "domHierarchy": {
+          "totalElements": 240,
+          "capturedNodes": 4,
+          "domTruncated": false,
+          "title": "HeyGen - AI Spokesperson Video Creator",
+          "lang": "en",
+          "dir": "ltr",
+          "headings": [
+            "Script",
+            "Avatar & Voice (Scene 1)"
+          ],
+          "buttons": [
+            "Apps",
+            "Generate",
+            "Add scene"
+          ]
+        },
+        "imageCount": 1,
+        "svgCount": 1,
+        "fontCount": 4,
+        "mediaQueries": [
+          "(max-width: 767px)",
+          "(min-width: 768px)",
+          "(min-width: 1280px)",
+          "(min-width: 1440px)"
+        ]
+      },
+      "cssProperties": {
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844
+        },
+        "display": "flex",
+        "position": "relative",
+        "zIndex": "auto",
+        "height": "844px",
+        "minHeight": "0px",
+        "textAlign": "left",
+        "flexDirection": "row",
+        "justifyContent": "flex-start",
+        "alignItems": "center",
+        "gridTemplateColumns": "none",
+        "gap": "16px",
+        "padding": "16px",
+        "margin": "0px",
+        "border": "1px solid #e2e3e6",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "#f7f8fa",
+        "backgroundImage": "",
+        "color": "#232833",
+        "fontFamily": "\"SF Pro Display\", system-ui, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "lineHeight": "20px",
+        "letterSpacing": "0px",
+        "pseudoBefore": "",
+        "pseudoAfter": ""
+      },
+      "interactionState": "default",
+      "screenshotRef": "docs/heygen-clone/evidence/screenshots/ai_studio_mobile_390x844.png",
+      "artifactRef": "",
+      "timestamp": "2026-12-14T03:21:17.335632+00:00",
+      "source": "playwright_runtime",
+      "corroboratingSources": [
+        "dom_inspector",
+        "visual_diff"
+      ],
+      "truncated": false,
+      "confidenceScore": 1.0,
+      "confidenceBreakdown": {
+        "directObservation": 0.4,
+        "multiSignalCorroboration": 0.25,
+        "contextMatch": 0.2,
+        "provenanceValid": 0.15,
+        "partialCapturePenalty": 0.0,
+        "conflictPenalty": 0.0,
+        "cappedByInference": false,
+        "rawScore": 1.0,
+        "finalScore": 1.0
+      },
+      "verificationStatus": "VERIFIED",
+      "inferenceExplanation": "",
+      "conflicts": []
+    }
+  ]
+}

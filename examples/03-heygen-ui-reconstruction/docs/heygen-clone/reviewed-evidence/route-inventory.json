@@ -1,0 +1,324 @@
+{
+  "sourceOrigin": "https://app.heygen.com",
+  "authGateOrigin": "https://auth.heygen.com",
+  "inspectedViewports": [
+    {
+      "name": "Desktop",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "Laptop",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "name": "Tablet",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "name": "Mobile",
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "routes": [
+    {
+      "route": "/home",
+      "title": "HeyGen - Home",
+      "status": "VERIFIED",
+      "primaryNav": "Home"
+    },
+    {
+      "route": "/projects",
+      "title": "HeyGen - Projects",
+      "status": "VERIFIED",
+      "primaryNav": "Projects",
+      "notes": "Observed in EMPTY_STATE; project card context menu marked INFERRED from standard HeyGen actions (Rename, Duplicate, Move to Trash)."
+    },
+    {
+      "route": "/projects/assets",
+      "title": "HeyGen - Uploads / Assets",
+      "status": "VERIFIED",
+      "primaryNav": "Projects > Assets"
+    },
+    {
+      "route": "/avatar/templates",
+      "title": "HeyGen - Welcome to AI Studio (Templates)",
+      "status": "VERIFIED",
+      "primaryNav": "Avatar > Templates (/templates redirects here)"
+    },
+    {
+      "route": "/avatar/my-avatars",
+      "title": "HeyGen - Manage Avatars (My & Public Avatars)",
+      "status": "VERIFIED",
+      "primaryNav": "Avatar > Avatars"
+    },
+    {
+      "route": "/avatar/my-avatars/:id",
+      "title": "HeyGen - Avatar Detail & Looks",
+      "status": "VERIFIED",
+      "primaryNav": "Avatar > Avatars > Detail"
+    },
+    {
+      "route": "/avatar/voices",
+      "title": "HeyGen - Voices",
+      "status": "VERIFIED",
+      "primaryNav": "Avatar > Voices"
+    },
+    {
+      "route": "/brand",
+      "title": "HeyGen - Brand Systems",
+      "status": "VERIFIED",
+      "primaryNav": "Brand"
+    },
+    {
+      "route": "/publish",
+      "title": "HeyGen - Publishing",
+      "status": "VERIFIED",
+      "primaryNav": "Publishing"
+    },
+    {
+      "route": "/apps",
+      "title": "HeyGen - App Library",
+      "status": "VERIFIED",
+      "primaryNav": "Apps > Home"
+    },
+    {
+      "route": "/apps/integrations",
+      "title": "HeyGen - Integrations",
+      "status": "VERIFIED",
+      "primaryNav": "Apps > Integrations"
+    },
+    {
+      "route": "/create-v4/draft",
+      "title": "HeyGen - AI Studio Video Editor",
+      "status": "VERIFIED",
+      "primaryNav": "AI Studio Editor"
+    },
+    {
+      "route": "/home?nav=General",
+      "title": "HeyGen - User & Workspace Settings Modal",
+      "status": "VERIFIED",
+      "primaryNav": "Account Menu > Settings (PII redacted)"
+    },
+    {
+      "route": "/developers/api",
+      "title": "Developers API Keys",
+      "status": "UNKNOWN",
+      "reason": "Intentionally skipped to avoid exposing private API keys/credentials."
+    }
+  ],
+  "planOrOnboardingGatedFeatures": [
+    {
+      "feature": "Home Step 2 (Tune Avatar) & Step 3 (Create Video) quick cards",
+      "status": "ONBOARDING_LOCKED_UNTIL_STEP_1"
+    },
+    {
+      "feature": "AI Studio Fast Beta toggle, Render Scene button, Interactivity tool",
+      "status": "PLAN_GATED_DIAMOND_BADGE"
+    },
+    {
+      "feature": "Apps > Video Podcast",
+      "status": "PLAN_OR_BETA_GATED"
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/home_desktop_1440x900.png",
+      "width": 1024,
+      "height": 640
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/home_laptop_1280x800.png",
+      "width": 1024,
+      "height": 640
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/home_tablet_768x1024.png",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/home_mobile_390x844.png",
+      "width": 474,
+      "height": 1024
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/projects_desktop_1440x900.png",
+      "width": 1024,
+      "height": 640
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/projects_laptop_1280x800.png",
+      "width": 1024,
+      "height": 640
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/projects_tablet_768x1024.png",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/projects_mobile_390x844.png",
+      "width": 474,
+      "height": 1024
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/uploads_assets_desktop_1440x900.png",
+      "width": 1024,
+      "height": 640
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/templates_desktop_1440x900.png",
+      "width": 1024,
+      "height": 640
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/templates_laptop_1280x800.png",
+      "width": 1024,
+      "height": 640
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/templates_tablet_768x1024.png",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/templates_mobile_390x844.png",
+      "width": 474,
+      "height": 1024
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/template_preview_modal_1440x900.png",
+      "width": 1024,
+      "height": 640
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/avatars_my_desktop_1440x900.png",
+      "width": 1024,
+      "height": 640
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/avatars_my_laptop_1280x800.png",
+      "width": 1024,
+      "height": 640
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/avatars_my_tablet_768x1024.png",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/avatars_my_mobile_390x844.png",
+      "width": 474,
+      "height": 1024
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/avatars_public_desktop_1440x900.png",
+      "width": 1024,
+      "height": 640
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/avatars_public_laptop_1280x800.png",
+      "width": 1024,
+      "height": 640
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/avatars_public_tablet_768x1024.png",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/avatars_public_mobile_390x844.png",
+      "width": 474,
+      "height": 1024
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/avatar_detail_desktop_1440x900.png",
+      "width": 908,
+      "height": 883
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/avatar_look_preview_modal_1440x900.png",
+      "width": 908,
+      "height": 883
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/avatar_voices_drawer_1440x900.png",
+      "width": 908,
+      "height": 883
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/ai_voice_desktop_1440x900.png",
+      "width": 908,
+      "height": 883
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/brand_hub_desktop_1440x900.png",
+      "width": 1024,
+      "height": 640
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/publishing_desktop_1440x900.png",
+      "width": 1024,
+      "height": 640
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/apps_desktop_1440x900.png",
+      "width": 1024,
+      "height": 640
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/integrations_desktop_1440x900.png",
+      "width": 1024,
+      "height": 640
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/ai_studio_desktop_1440x900.png",
+      "width": 1024,
+      "height": 640
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/ai_studio_avatar_picker_1440x900.png",
+      "width": 1024,
+      "height": 640
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/ai_studio_voice_picker_1440x900.png",
+      "width": 1024,
+      "height": 640
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/ai_studio_media_panel_1440x900.png",
+      "width": 1024,
+      "height": 640
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/ai_studio_elements_panel_1440x900.png",
+      "width": 1024,
+      "height": 640
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/ai_studio_captions_panel_1440x900.png",
+      "width": 1024,
+      "height": 640
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/ai_studio_laptop_1280x800.png",
+      "width": 1024,
+      "height": 640
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/ai_studio_tablet_768x1024.png",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "file": "docs/heygen-clone/evidence/screenshots/ai_studio_mobile_390x844.png",
+      "width": 474,
+      "height": 1024
+    }
+  ]
+}

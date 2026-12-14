@@ -1,0 +1,25 @@
+:root {
+  --brand: #00c4ff;
+  --brandAccessible: #00a7d9;
+  --brandAccessibleText: #007091;
+  --textTitle: #232833;
+  --textBody: #4e5666;
+  --textSupport: #687080;
+  --textDisable: #bcc1cc;
+  --textTitleRev: #ffffff;
+  --fillGeneral: #ffffff;
+  --fillUpper: #ffffff;
+  --fillBlock: #f7f8fa;
+  --fillBackground: #f7f8fa;
+  --fillBrandBlock: #f9feff;
+  --line: #e2e3e6;
+  --lineSolid: #eaecee;
+  --lineDarker: #cdced2;
+  --UXHover: #eaecee;
+  --UXPrimarySelect: #e3f4fa;
+  --UXPrimaryHover: #cff0fb;
+  --More-red: #e54945;
+  --More-gold: #ffaa00;
+  --More-green: #00bf8f;
+  --box-shadow-elevated: 0px 2px 4px -2px rgba(0, 0, 0, 0.06), 0px 4px 8px -2px rgba(0, 0, 0, 0.10);
+}

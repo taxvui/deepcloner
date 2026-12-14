@@ -1,0 +1,255 @@
+{
+  "consoleErrors": [],
+  "pageErrors": [],
+  "brokenImages": [],
+  "anyHorizontalOverflow": false,
+  "overflowResults": [
+    {
+      "route": "/home",
+      "viewport": "1440x900",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "overflow": false,
+      "imgCount": 6
+    },
+    {
+      "route": "/projects",
+      "viewport": "1440x900",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "overflow": false,
+      "imgCount": 3
+    },
+    {
+      "route": "/projects/assets",
+      "viewport": "1440x900",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "overflow": false,
+      "imgCount": 3
+    },
+    {
+      "route": "/avatar/templates",
+      "viewport": "1440x900",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "overflow": false,
+      "imgCount": 6
+    },
+    {
+      "route": "/avatar/my-avatars",
+      "viewport": "1440x900",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "overflow": false,
+      "imgCount": 18
+    },
+    {
+      "route": "/avatar/my-avatars/av-marieke",
+      "viewport": "1440x900",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "overflow": false,
+      "imgCount": 7
+    },
+    {
+      "route": "/avatar/voices",
+      "viewport": "1440x900",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "overflow": false,
+      "imgCount": 0
+    },
+    {
+      "route": "/brand",
+      "viewport": "1440x900",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "overflow": false,
+      "imgCount": 0
+    },
+    {
+      "route": "/publish",
+      "viewport": "1440x900",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "overflow": false,
+      "imgCount": 0
+    },
+    {
+      "route": "/apps",
+      "viewport": "1440x900",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "overflow": false,
+      "imgCount": 4
+    },
+    {
+      "route": "/apps/integrations",
+      "viewport": "1440x900",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "overflow": false,
+      "imgCount": 0
+    },
+    {
+      "route": "/create-v4/draft",
+      "viewport": "1440x900",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "overflow": false,
+      "imgCount": 4
+    },
+    {
+      "route": "/home",
+      "viewport": "1280x800",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false,
+      "imgCount": 6
+    },
+    {
+      "route": "/projects",
+      "viewport": "1280x800",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false,
+      "imgCount": 3
+    },
+    {
+      "route": "/avatar/templates",
+      "viewport": "1280x800",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false,
+      "imgCount": 6
+    },
+    {
+      "route": "/avatar/my-avatars",
+      "viewport": "1280x800",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false,
+      "imgCount": 18
+    },
+    {
+      "route": "/create-v4/draft",
+      "viewport": "1280x800",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflow": false,
+      "imgCount": 4
+    },
+    {
+      "route": "/home",
+      "viewport": "768x1024",
+      "scrollWidth": 768,
+      "innerWidth": 768,
+      "overflow": false,
+      "imgCount": 6
+    },
+    {
+      "route": "/projects",
+      "viewport": "768x1024",
+      "scrollWidth": 768,
+      "innerWidth": 768,
+      "overflow": false,
+      "imgCount": 3
+    },
+    {
+      "route": "/avatar/templates",
+      "viewport": "768x1024",
+      "scrollWidth": 768,
+      "innerWidth": 768,
+      "overflow": false,
+      "imgCount": 6
+    },
+    {
+      "route": "/avatar/my-avatars",
+      "viewport": "768x1024",
+      "scrollWidth": 768,
+      "innerWidth": 768,
+      "overflow": false,
+      "imgCount": 18
+    },
+    {
+      "route": "/create-v4/draft",
+      "viewport": "768x1024",
+      "scrollWidth": 768,
+      "innerWidth": 768,
+      "overflow": false,
+      "imgCount": 4
+    },
+    {
+      "route": "/home",
+      "viewport": "390x844",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflow": false,
+      "imgCount": 6
+    },
+    {
+      "route": "/projects",
+      "viewport": "390x844",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflow": false,
+      "imgCount": 3
+    },
+    {
+      "route": "/avatar/templates",
+      "viewport": "390x844",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflow": false,
+      "imgCount": 6
+    },
+    {
+      "route": "/avatar/my-avatars",
+      "viewport": "390x844",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflow": false,
+      "imgCount": 18
+    },
+    {
+      "route": "/create-v4/draft",
+      "viewport": "390x844",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflow": false,
+      "imgCount": 4
+    }
+  ],
+  "interactionChecks": {
+    "template_preview_modal": true,
+    "studio_script_enables_generate": true,
+    "studio_add_scene": true,
+    "projects_empty_state": true,
+    "project_create_and_persist_reload": true,
+    "project_rename": true,
+    "project_delete": true
+  },
+  "visualDiffMetrics": [
+    {
+      "screen": "Home (1440x900)",
+      "meanChannelSimilarityPct": 85.93
+    },
+    {
+      "screen": "Projects (1440x900)",
+      "meanChannelSimilarityPct": 95.11
+    },
+    {
+      "screen": "Templates (1440x900)",
+      "meanChannelSimilarityPct": 90.66
+    },
+    {
+      "screen": "Avatars (1440x900)",
+      "meanChannelSimilarityPct": 82.95
+    },
+    {
+      "screen": "AI Studio (1440x900)",
+      "meanChannelSimilarityPct": 80.99
+    }
+  ]
+}

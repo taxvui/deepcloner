@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "source": "https://app.heygen.com/:root & https://auth.heygen.com/:root",
+    "evidenceId": "ev-07d03fe268b0",
+    "status": "VERIFIED"
+  },
+  "brand": {
+    "primary": { "value": "#00c4ff", "cssVar": "--brand", "status": "VERIFIED" },
+    "accessible": { "value": "#00a7d9", "cssVar": "--brandAccessible", "status": "VERIFIED" },
+    "accessibleText": { "value": "#007091", "cssVar": "--brandAccessibleText", "status": "VERIFIED" },
+    "scale": {
+      "1": "#e6f9ff",
+      "2": "#c2f1ff",
+      "3": "#91e6ff",
+      "4": "#5edaff",
+      "5": "#2ecfff",
+      "6": "#00c4ff",
+      "7": "#00a7d9",
+      "8": "#008bb5",
+      "9": "#007091",
+      "10": "#005873"
+    }
+  },
+  "secondaryAndSemantic": {
+    "darkAction": { "value": "#232833", "cssVar": "--textTitle", "usage": "Primary dark pill CTAs (New Avatar, Try it, Create from Template)", "status": "VERIFIED" },
+    "activeCharcoalTile": { "value": "#2c3237", "usage": "Active icon tile for Projects & Apps in left rail", "status": "ESTIMATED_FROM_SCREENSHOT" },
+    "brandMagentaTile": { "value": "#e879f9", "usage": "Active Brand nav gradient accent", "status": "ESTIMATED_FROM_SCREENSHOT" },
+    "avatarInitialBg": { "value": "#b91c52", "usage": "Bottom-left user initial circle", "status": "ESTIMATED_FROM_SCREENSHOT" },
+    "red": { "value": "#e54945", "light": "#ffece8", "cssVar": "--More-red", "status": "VERIFIED" },
+    "orange": { "value": "#ff791a", "light": "#fff5e8", "cssVar": "--More-orange", "status": "VERIFIED" },
+    "gold": { "value": "#ffaa00", "light": "#fff8ea", "cssVar": "--More-gold", "usage": "Premium diamond badges", "status": "VERIFIED" },
+    "green": { "value": "#00bf8f", "cssVar": "--More-green", "usage": "NEW badge pills on Integrations", "status": "VERIFIED" }
+  },
+  "backgrounds": {
+    "appCanvas": { "value": "#f7f8fa", "cssVar": "--fillBackground", "status": "VERIFIED" },
+    "pageSurface": { "value": "#ffffff", "cssVar": "--fillGeneral", "status": "VERIFIED" },
+    "elevatedSurface": { "value": "#ffffff", "cssVar": "--fillUpper", "status": "VERIFIED" },
+    "subtleBlock": { "value": "#f7f8fa", "cssVar": "--fillBlock", "status": "VERIFIED" },
+    "brandTintBlock": { "value": "#f9feff", "cssVar": "--fillBrandBlock", "status": "VERIFIED" },
+    "skeleton": { "value": "#e8e8e8", "cssVar": "--fillSkeleton", "status": "VERIFIED" },
+    "shimmer": { "value": "#f3f3f5", "cssVar": "--fillShimmer", "status": "VERIFIED" },
+    "studioStageBackdrop": { "value": "#9ea2a8", "usage": "AI Studio center canvas backdrop when Avatar inspector is focused", "status": "ESTIMATED_FROM_SCREENSHOT" },
+    "onboardingHeroDark": { "value": "linear-gradient(115deg, #0d1324 0%, #162235 52%, #243b4a 100%)", "usage": "Home Step 1 Create your free Avatar hero banner", "status": "ESTIMATED_FROM_SCREENSHOT" }
+  },
+  "text": {
+    "title": { "value": "#232833", "cssVar": "--textTitle", "status": "VERIFIED" },
+    "body": { "value": "#4e5666", "cssVar": "--textBody", "status": "VERIFIED" },
+    "support": { "value": "#687080", "cssVar": "--textSupport", "status": "VERIFIED" },
+    "disabled": { "value": "#bcc1cc", "cssVar": "--textDisable", "status": "VERIFIED" },
+    "inverseTitle": { "value": "#ffffff", "cssVar": "--textTitleRev", "status": "VERIFIED" },
+    "inverseBody": { "value": "#d8d8d8", "cssVar": "--textBodyRev", "status": "VERIFIED" }
+  },
+  "bordersAndStates": {
+    "line": { "value": "#e2e3e6", "cssVar": "--line", "status": "VERIFIED" },
+    "lineSolid": { "value": "#eaecee", "cssVar": "--lineSolid", "status": "VERIFIED" },
+    "lineDarker": { "value": "#cdced2", "cssVar": "--lineDarker", "status": "VERIFIED" },
+    "hoverNeutral": { "value": "#eaecee", "cssVar": "--UXHover", "status": "VERIFIED" },
+    "activeNeutral": { "value": "rgba(35, 40, 51, 0.12)", "cssVar": "--UXActive", "status": "VERIFIED" },
+    "primarySelect": { "value": "#e3f4fa", "cssVar": "--UXPrimarySelect", "usage": "Active secondary sidebar nav pill", "status": "VERIFIED" },
+    "primaryHover": { "value": "#cff0fb", "cssVar": "--UXPrimaryHover", "status": "VERIFIED" }
+  }
+}

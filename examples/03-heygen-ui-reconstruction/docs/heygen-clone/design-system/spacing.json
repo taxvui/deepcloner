@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "source": "boundingBox() measurements at 1440x900, 1280x800, 768x1024, 390x844",
+    "unit": "px"
+  },
+  "scale": {
+    "xs": { "value": 4, "status": "VERIFIED" },
+    "sm": { "value": 8, "status": "VERIFIED" },
+    "md": { "value": 12, "status": "VERIFIED" },
+    "lg": { "value": 16, "status": "VERIFIED" },
+    "xl": { "value": 24, "status": "VERIFIED" },
+    "2xl": { "value": 32, "status": "VERIFIED" },
+    "3xl": { "value": 40, "status": "VERIFIED" }
+  },
+  "measuredGapsAndInsets": {
+    "railOuterInset": { "value": 8.8, "applied": 8, "usage": "Outer viewport margin around floating primary rail & studio panels", "status": "VERIFIED" },
+    "railInternalPadding": { "top": 10, "x": 16, "bottom": 16, "status": "VERIFIED" },
+    "homeMainLeftOffset": { "value": 143.6, "applied": 144, "usage": "Home content start X at 1440x900 (78px rail + ~56px breathing room)", "status": "VERIFIED" },
+    "dualSidebarMainLeftOffset": { "value": 303.6, "applied": 304, "usage": "Main content start X when 216px secondary drawer is open", "status": "VERIFIED" },
+    "cardGridGap": { "value": 16, "usage": "Gap between project cards, template cards, app pills, and integration cards", "status": "VERIFIED" },
+    "studioZoneGap": { "value": 8, "usage": "Gap between AI Studio top bar (52px), Script card, Canvas/Timeline, Inspector, and Tool rail", "status": "VERIFIED" }
+  },
+  "borderRadius": {
+    "sm": { "value": "8px", "usage": "Scene thumbnails, small badges, inner controls", "status": "ESTIMATED" },
+    "md": { "value": "12px", "usage": "Icon tiles in primary rail (40-44px), studio inspector cards, dropdown menus", "status": "ESTIMATED" },
+    "lg": { "value": "16px", "usage": "Floating sidebars, project/template/avatar/integration cards, studio panels, login card", "status": "VERIFIED" },
+    "xl": { "value": "20px", "usage": "Home Step 1/2/3 onboarding cards, large modal dialogs", "status": "ESTIMATED" },
+    "pill": { "value": "9999px", "usage": "Buttons, search bars, announcement banner, Ask Orby pill, Home Apps 72px cards, secondary nav active pill", "status": "VERIFIED" }
+  },
+  "shadows": {
+    "elevated": {
+      "value": "0px 2px 4px -2px rgba(0, 0, 0, 0.06), 0px 4px 8px -2px rgba(0, 0, 0, 0.10)",
+      "cssVar": "--box-shadow-elevated",
+      "usage": "Floating left rail, Ask Orby pill, popovers, dropdowns",
+      "status": "VERIFIED"
+    },
+    "cardSubtle": {
+      "value": "0px 1px 3px rgba(15, 23, 42, 0.04), 0px 1px 2px rgba(15, 23, 42, 0.03)",
+      "usage": "Home Apps pills, Integration cards, AI Studio floating panels",
+      "status": "ESTIMATED"
+    },
+    "modal": {
+      "value": "0px 20px 48px -12px rgba(15, 23, 42, 0.22)",
+      "usage": "Template Preview Modal (1296x652), Avatar Look Preview, Settings Modal",
+      "status": "ESTIMATED"
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "source": "https://app.heygen.com @font-face & https://auth.heygen.com",
+    "evidenceId": "ev-07d03fe268b0"
+  },
+  "fontFamilies": {
+    "display": {
+      "observed": "\"ABC Solar Display\", \"SF Pro Display\", system-ui, sans-serif",
+      "reconstructionFallback": "\"Plus Jakarta Sans\", \"Inter\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "weightsObserved": [100, 400, 700],
+      "status": "VERIFIED (fallback stack ESTIMATED for local open-license rendering)"
+    },
+    "sans": {
+      "observed": "\"SF Pro Display\", \"TT Norms Pro\", system-ui, -apple-system, sans-serif",
+      "reconstructionFallback": "\"Inter\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif",
+      "weightsObserved": [300, 400, 500, 600, 700],
+      "status": "VERIFIED"
+    }
+  },
+  "scale": {
+    "pageDisplayTitle": {
+      "fontSize": "28px",
+      "lineHeight": "36px",
+      "fontWeight": 700,
+      "letterSpacing": "-0.02em",
+      "usage": "Page titles (Projects, Welcome to AI Studio, Brand Systems, App Library, Integrations)",
+      "status": "VERIFIED"
+    },
+    "homeWelcomeTitle": {
+      "fontSize": "24px",
+      "lineHeight": "32px",
+      "fontWeight": 600,
+      "usage": "Home top greeting (Welcome, <User>)",
+      "status": "VERIFIED"
+    },
+    "heroBannerHeading": {
+      "fontSize": "26px",
+      "lineHeight": "32px",
+      "fontWeight": 700,
+      "usage": "Home Step 1 banner & Apps Prompt to Video banner",
+      "status": "ESTIMATED_FROM_BOUNDING_BOX"
+    },
+    "sectionHeading": {
+      "fontSize": "18px",
+      "lineHeight": "24px",
+      "fontWeight": 600,
+      "usage": "Use a template, Modal titles, Avatar detail title",
+      "status": "VERIFIED"
+    },
+    "subSectionLabel": {
+      "fontSize": "14px",
+      "lineHeight": "20px",
+      "fontWeight": 600,
+      "usage": "My videos, Apps, Script header, Inspector group titles",
+      "status": "VERIFIED"
+    },
+    "body": {
+      "fontSize": "14px",
+      "lineHeight": "20px",
+      "fontWeight": 400,
+      "usage": "Inputs, primary buttons, tabs, secondary nav items, voice rows",
+      "status": "VERIFIED"
+    },
+    "bodyCompact": {
+      "fontSize": "13px",
+      "lineHeight": "18px",
+      "fontWeight": 500,
+      "usage": "Filter pills, card titles, dropdown items, studio controls",
+      "status": "ESTIMATED_FROM_SCREENSHOT"
+    },
+    "caption": {
+      "fontSize": "12px",
+      "lineHeight": "16px",
+      "fontWeight": 400,
+      "usage": "Card descriptions, metadata bullets, badges",
+      "status": "VERIFIED"
+    },
+    "railLabel": {
+      "fontSize": "11px",
+      "lineHeight": "14px",
+      "fontWeight": 500,
+      "usage": "Primary left rail & AI Studio far-right tool rail labels",
+      "status": "ESTIMATED_FROM_SCREENSHOT"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "viewports": {
+    "desktop": { "width": 1440, "height": 900, "status": "VERIFIED" },
+    "laptop": { "width": 1280, "height": 800, "status": "VERIFIED" },
+    "tablet": { "width": 768, "height": 1024, "status": "VERIFIED" },
+    "mobile": { "width": 390, "height": 844, "status": "VERIFIED" }
+  },
+  "appShell": {
+    "primaryRail": {
+      "width": 78,
+      "outerMargin": 8.8,
+      "heightAt900": 882.4,
+      "borderRadius": 16,
+      "visibility": "Visible on Desktop (1440), Laptop (1280), Tablet (768); hidden behind top-left 40px circular hamburger button on Mobile (390)",
+      "status": "VERIFIED"
+    },
+    "secondarySubSidebar": {
+      "width": 216,
+      "combinedShellWidth": 294,
+      "mainStartOffset": 304,
+      "collapseToggleSize": 32,
+      "activeRoutes": ["/projects", "/projects/assets", "/avatar/templates", "/avatar/my-avatars", "/avatar/voices", "/brand", "/apps", "/apps/integrations"],
+      "omittedRoutes": ["/home", "/publish", "/create-v4/draft"],
+      "status": "VERIFIED"
+    },
+    "header": {
+      "homeTopRowHeight": 64,
+      "studioTopBarHeight": 52,
+      "floatingAskOrbyPosition": { "top": 24, "right": 24 },
+      "status": "VERIFIED"
+    }
+  },
+  "aiStudioLayout": {
+    "desktop1440x900": {
+      "topToolbar": { "x": 0, "y": 0, "width": 1440, "height": 52, "status": "VERIFIED" },
+      "leftScriptCard": { "x": 8, "y": 60, "width": 399, "height": 832, "borderRadius": 16, "status": "VERIFIED" },
+      "centerCanvasRegion": { "x": 415, "y": 60, "width": 653, "height": 656, "canvas16x9": "576x324", "status": "VERIFIED" },
+      "bottomTimelineCard": { "x": 415, "y": 724, "width": 653, "height": 168, "borderRadius": 16, "status": "VERIFIED" },
+      "rightInspectorCard": { "x": 1076, "y": 60, "width": 288, "height": 832, "borderRadius": 16, "status": "VERIFIED" },
+      "farRightToolRail": { "x": 1368, "y": 60, "width": 64, "height": 832, "toolCount": 11, "status": "VERIFIED" }
+    },
+    "tabletAndMobile": {
+      "behavior": "Switches from 5-column horizontal split to stacked vertical zones: Top bar -> Compact Video Canvas + Timeline -> Active Inspector & Tool Rail -> Script Editor below",
+      "status": "VERIFIED"
+    }
+  }
+}

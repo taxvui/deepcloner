@@ -1,0 +1,96 @@
+{
+  "buttons": {
+    "primaryDarkPill": {
+      "height": "40px",
+      "compactHeight": "32px",
+      "paddingX": "18px",
+      "borderRadius": "9999px",
+      "background": "#232833",
+      "color": "#ffffff",
+      "fontSize": "14px",
+      "fontWeight": 500,
+      "examples": ["+ New Avatar", "Try it (28px)", "Create from Template (44px)"],
+      "status": "VERIFIED"
+    },
+    "primaryBrandPill": {
+      "height": "32px",
+      "width": "84px (AI Studio Generate)",
+      "paddingX": "16px",
+      "borderRadius": "9999px",
+      "backgroundEnabled": "#00c4ff",
+      "colorEnabled": "#232833",
+      "backgroundDisabled": "#e2e3e6",
+      "colorDisabled": "#8e95a2",
+      "examples": ["Generate (AI Studio top-right)"],
+      "status": "VERIFIED"
+    },
+    "secondaryOutlinePill": {
+      "height": "32px to 40px",
+      "paddingX": "14px",
+      "borderRadius": "9999px",
+      "background": "#ffffff",
+      "border": "1px solid #e2e3e6",
+      "color": "#232833",
+      "hoverBackground": "#f7f8fa",
+      "examples": ["Filters", "Edit voice", "+ Add new", "+ Add scene (40px full width)"],
+      "status": "VERIFIED"
+    },
+    "circularIconAction": {
+      "size": "40px x 40px (Search: 32px-40px)",
+      "borderRadius": "9999px",
+      "background": "#ffffff",
+      "border": "1px solid #eaecee",
+      "examples": ["Projects Search, Filter, View, Sort buttons"],
+      "status": "VERIFIED"
+    },
+    "askOrbyFloatingPill": {
+      "size": "132px x 40px",
+      "position": "top-right (top: 24px, right: 24px)",
+      "borderRadius": "9999px",
+      "background": "#ffffff",
+      "boxShadow": "--box-shadow-elevated",
+      "badge": "20px #e54945 notification circle",
+      "status": "VERIFIED"
+    }
+  },
+  "inputs": {
+    "searchPill": {
+      "height": "32px to 36px",
+      "borderRadius": "9999px",
+      "background": "#ffffff",
+      "border": "1px solid #e2e3e6",
+      "focusBorder": "#00c4ff",
+      "paddingX": "14px",
+      "placeholderColor": "#687080",
+      "measuredWidths": {
+        "templatesSearch": "212px",
+        "avatarsPublicSearch": "839px (flex-1)",
+        "voicesSearch": "360px"
+      },
+      "status": "VERIFIED"
+    }
+  },
+  "cards": {
+    "homeOnboardingHero": { "size": "849px x 144px at 1440px", "borderRadius": "20px", "status": "VERIFIED" },
+    "homeOnboardingStep": { "size": "176px x 144px at 1440px", "borderRadius": "20px", "background": "#f3f5f8", "status": "VERIFIED" },
+    "homeAppPillCard": { "size": "400px x 72px at 1440px", "borderRadius": "9999px", "background": "#ffffff", "border": "1px solid #eaecee", "status": "VERIFIED" },
+    "templateCard16x9": { "size": "380.5px x 214px thumbnail", "aspectRatio": "16/9", "borderRadius": "16px", "status": "VERIFIED" },
+    "avatarCollageCard": { "layout": "3-tile collage (1 large portrait left + 2 stacked right) or single portrait, rounded-2xl", "height": "252px", "status": "VERIFIED" },
+    "integrationCard": { "grid": "4 columns at 1440px", "borderRadius": "16px", "border": "1px solid #eaecee", "padding": "20px", "badge": "NEW (#00bf8f)", "status": "VERIFIED" }
+  },
+  "modals": {
+    "templatePreviewModal": {
+      "size": "1296px x 652px at 1440x900",
+      "borderRadius": "20px",
+      "backdrop": "rgba(25, 25, 25, 0.45)",
+      "structure": "Header title + close X, centered 16:9 video preview player, horizontal multi-scene thumbnail strip, bottom centered dark pill CTA ('Create from Template')",
+      "status": "VERIFIED"
+    },
+    "settingsModal": {
+      "size": "920px x 640px (ESTIMATED)",
+      "borderRadius": "20px",
+      "structure": "Left 220px settings nav (Profile Settings / Workspace Settings) + right scrollable form pane",
+      "status": "VERIFIED"
+    }
+  }
+}
